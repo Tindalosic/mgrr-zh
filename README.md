@@ -74,10 +74,10 @@ CPK 重打包器在 [`tools/cpktool`](tools/cpktool)，需要 .NET 8 SDK：
 
 ```powershell
 dotnet build tools\cpktool\cpktool.csproj -c Release
-tools\cpktool\bin\Release\net8.0\cpktool.exe 原版.cpk 输出.cpk 替换清单.tsv
+tools\cpktool\bin\Release\net8.0\cpktool.exe 原版.cpk 输出.cpk build\patch_map.tsv
 ```
 
-替换清单每行是 `CPK 内路径<TAB>替换文件路径`。当前构建方式是 store-only（替换项不压缩），原版可读、游戏能加载，体积会比压缩版大。
+`build/patch_map.tsv` 已列出本版 276 个替换项到 `build/` 的相对路径，在仓库根目录执行即可。清单每行是 `CPK 内路径<TAB>替换文件路径`。当前构建方式是 store-only（替换项不压缩），原版可读、游戏能加载，体积会比压缩版大。
 
 ## 现代化适配
 

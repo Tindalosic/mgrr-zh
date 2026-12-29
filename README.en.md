@@ -74,10 +74,10 @@ The CPK repacker lives in [`tools/cpktool`](tools/cpktool) and needs the .NET 8 
 
 ```powershell
 dotnet build tools\cpktool\cpktool.csproj -c Release
-tools\cpktool\bin\Release\net8.0\cpktool.exe original.cpk output.cpk replacements.tsv
+tools\cpktool\bin\Release\net8.0\cpktool.exe original.cpk output.cpk build\patch_map.tsv
 ```
 
-Each line of the replacement list is `path-inside-CPK<TAB>replacement-file-path`. This build is store-only (replaced entries are uncompressed). The game loads the result; it is larger than the original compressed archive.
+`build/patch_map.tsv` already maps all 276 replacements to their relative paths under `build/`; run the command from the repository root. Each line of the list is `path-inside-CPK<TAB>replacement-file-path`. This build is store-only (replaced entries are uncompressed). The game loads the result; it is larger than the original compressed archive.
 
 ## Modernization
 
