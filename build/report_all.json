@@ -1,0 +1,3176 @@
+[
+ {
+  "name": "ckmsg_codec_1st_us",
+  "glyphs": 1934,
+  "atlas": [
+   2048,
+   2048
+  ],
+  "dds": 4194304,
+  "orig_mcd": 933496,
+  "new_mcd": 543720,
+  "orig_wtb": 135296,
+  "new_wtb": 4198528,
+  "orig_dat": 1163264,
+  "new_dat": 774144,
+  "orig_dtt": 143360,
+  "new_dtt": 4206592,
+  "bbox_y": [
+   -27,
+   8
+  ],
+  "texid": 1731167865,
+  "sec": 1.15
+ },
+ {
+  "name": "ckmsg_codec_2st_us",
+  "glyphs": 1915,
+  "atlas": [
+   2048,
+   2048
+  ],
+  "dds": 4194304,
+  "orig_mcd": 906300,
+  "new_mcd": 528734,
+  "orig_wtb": 135296,
+  "new_wtb": 4198528,
+  "orig_dat": 1110016,
+  "new_dat": 729088,
+  "orig_dtt": 143360,
+  "new_dtt": 4206592,
+  "bbox_y": [
+   -27,
+   8
+  ],
+  "texid": 546307241,
+  "sec": 1.18
+ },
+ {
+  "name": "ckmsg_codec_3st_us",
+  "glyphs": 1798,
+  "atlas": [
+   2048,
+   2048
+  ],
+  "dds": 4194304,
+  "orig_mcd": 758888,
+  "new_mcd": 450478,
+  "orig_wtb": 135296,
+  "new_wtb": 4198528,
+  "orig_dat": 933888,
+  "new_dat": 626688,
+  "orig_dtt": 143360,
+  "new_dtt": 4206592,
+  "bbox_y": [
+   -27,
+   8
+  ],
+  "texid": 502256921,
+  "sec": 0.9
+ },
+ {
+  "name": "ckmsg_codec_4st_us",
+  "glyphs": 1791,
+  "atlas": [
+   2048,
+   2048
+  ],
+  "dds": 4194304,
+  "orig_mcd": 743832,
+  "new_mcd": 446182,
+  "orig_wtb": 135296,
+  "new_wtb": 4198528,
+  "orig_dat": 913408,
+  "new_dat": 614400,
+  "orig_dtt": 143360,
+  "new_dtt": 4206592,
+  "bbox_y": [
+   -27,
+   8
+  ],
+  "texid": 802097417,
+  "sec": 0.86
+ },
+ {
+  "name": "ckmsg_codec_5st_us",
+  "glyphs": 1733,
+  "atlas": [
+   2048,
+   2048
+  ],
+  "dds": 4194304,
+  "orig_mcd": 650400,
+  "new_mcd": 395324,
+  "orig_wtb": 135296,
+  "new_wtb": 4198528,
+  "orig_dat": 794624,
+  "new_dat": 536576,
+  "orig_dtt": 143360,
+  "new_dtt": 4206592,
+  "bbox_y": [
+   -27,
+   8
+  ],
+  "texid": 313467065,
+  "sec": 0.77
+ },
+ {
+  "name": "ckmsg_codec_6st_us",
+  "glyphs": 1566,
+  "atlas": [
+   2048,
+   2048
+  ],
+  "dds": 4194304,
+  "orig_mcd": 441624,
+  "new_mcd": 286686,
+  "orig_wtb": 135296,
+  "new_wtb": 4198528,
+  "orig_dat": 466944,
+  "new_dat": 315392,
+  "orig_dtt": 143360,
+  "new_dtt": 4206592,
+  "bbox_y": [
+   -27,
+   8
+  ],
+  "texid": 1427069545,
+  "sec": 0.65
+ },
+ {
+  "name": "ckmsg_codec_7st_us",
+  "glyphs": 1739,
+  "atlas": [
+   2048,
+   2048
+  ],
+  "dds": 4194304,
+  "orig_mcd": 619248,
+  "new_mcd": 384628,
+  "orig_wtb": 135296,
+  "new_wtb": 4198528,
+  "orig_dat": 774144,
+  "new_dat": 536576,
+  "orig_dtt": 143360,
+  "new_dtt": 4206592,
+  "bbox_y": [
+   -27,
+   8
+  ],
+  "texid": 1752134617,
+  "sec": 0.79
+ },
+ {
+  "name": "ckmsg_p091_us",
+  "glyphs": 107,
+  "atlas": [
+   512,
+   512
+  ],
+  "dds": 262144,
+  "orig_mcd": 8188,
+  "new_mcd": 9310,
+  "orig_wtb": 69760,
+  "new_wtb": 266368,
+  "orig_dat": 24576,
+  "new_dat": 24576,
+  "orig_dtt": 77824,
+  "new_dtt": 274432,
+  "bbox_y": [
+   -27,
+   8
+  ],
+  "texid": 1316921939,
+  "sec": 0.05
+ },
+ {
+  "name": "ckmsg_p092_us",
+  "glyphs": 1,
+  "atlas": [
+   256,
+   256
+  ],
+  "dds": 65536,
+  "orig_mcd": 1972,
+  "new_mcd": 1590,
+  "orig_wtb": 12416,
+  "new_wtb": 69760,
+  "orig_dat": 12288,
+  "new_dat": 12288,
+  "orig_dtt": 20480,
+  "new_dtt": 77824,
+  "bbox_y": [
+   -24,
+   3
+  ],
+  "texid": 1278745610,
+  "sec": 0.01
+ },
+ {
+  "name": "ckmsg_p110_us",
+  "glyphs": 1,
+  "atlas": [
+   256,
+   256
+  ],
+  "dds": 65536,
+  "orig_mcd": 7908,
+  "new_mcd": 6696,
+  "orig_wtb": 12416,
+  "new_wtb": 69760,
+  "orig_dat": 20480,
+  "new_dat": 20480,
+  "orig_dtt": 20480,
+  "new_dtt": 77824,
+  "bbox_y": [
+   -24,
+   3
+  ],
+  "texid": 929614139,
+  "sec": 0.02
+ },
+ {
+  "name": "ckmsg_p118_us",
+  "glyphs": 656,
+  "atlas": [
+   1024,
+   1024
+  ],
+  "dds": 1048576,
+  "orig_mcd": 83116,
+  "new_mcd": 80904,
+  "orig_wtb": 135296,
+  "new_wtb": 1052800,
+  "orig_dat": 106496,
+  "new_dat": 102400,
+  "orig_dtt": 143360,
+  "new_dtt": 1060864,
+  "bbox_y": [
+   -27,
+   8
+  ],
+  "texid": 964401283,
+  "sec": 0.19
+ },
+ {
+  "name": "ckmsg_p128_us",
+  "glyphs": 603,
+  "atlas": [
+   1024,
+   1024
+  ],
+  "dds": 1048576,
+  "orig_mcd": 79208,
+  "new_mcd": 77032,
+  "orig_wtb": 135296,
+  "new_wtb": 1052800,
+  "orig_dat": 106496,
+  "new_dat": 102400,
+  "orig_dtt": 143360,
+  "new_dtt": 1060864,
+  "bbox_y": [
+   -27,
+   8
+  ],
+  "texid": 734934893,
+  "sec": 0.18
+ },
+ {
+  "name": "ckmsg_p138_us",
+  "glyphs": 627,
+  "atlas": [
+   1024,
+   1024
+  ],
+  "dds": 1048576,
+  "orig_mcd": 79264,
+  "new_mcd": 78592,
+  "orig_wtb": 135296,
+  "new_wtb": 1052800,
+  "orig_dat": 102400,
+  "new_dat": 102400,
+  "orig_dtt": 143360,
+  "new_dtt": 1060864,
+  "bbox_y": [
+   -27,
+   8
+  ],
+  "texid": 326258696,
+  "sec": 0.17
+ },
+ {
+  "name": "ckmsg_p140_us",
+  "glyphs": 626,
+  "atlas": [
+   1024,
+   1024
+  ],
+  "dds": 1048576,
+  "orig_mcd": 80608,
+  "new_mcd": 79102,
+  "orig_wtb": 135296,
+  "new_wtb": 1052800,
+  "orig_dat": 102400,
+  "new_dat": 102400,
+  "orig_dtt": 143360,
+  "new_dtt": 1060864,
+  "bbox_y": [
+   -27,
+   8
+  ],
+  "texid": 11942153,
+  "sec": 0.17
+ },
+ {
+  "name": "ckmsg_p150_us",
+  "glyphs": 592,
+  "atlas": [
+   1024,
+   1024
+  ],
+  "dds": 1048576,
+  "orig_mcd": 75320,
+  "new_mcd": 74346,
+  "orig_wtb": 135296,
+  "new_wtb": 1052800,
+  "orig_dat": 98304,
+  "new_dat": 98304,
+  "orig_dtt": 143360,
+  "new_dtt": 1060864,
+  "bbox_y": [
+   -27,
+   8
+  ],
+  "texid": 940203628,
+  "sec": 0.17
+ },
+ {
+  "name": "ckmsg_p168_us",
+  "glyphs": 585,
+  "atlas": [
+   1024,
+   1024
+  ],
+  "dds": 1048576,
+  "orig_mcd": 73520,
+  "new_mcd": 72844,
+  "orig_wtb": 135296,
+  "new_wtb": 1052800,
+  "orig_dat": 98304,
+  "new_dat": 94208,
+  "orig_dtt": 143360,
+  "new_dtt": 1060864,
+  "bbox_y": [
+   -27,
+   8
+  ],
+  "texid": 615292986,
+  "sec": 0.17
+ },
+ {
+  "name": "ckmsg_p170_us",
+  "glyphs": 580,
+  "atlas": [
+   1024,
+   1024
+  ],
+  "dds": 1048576,
+  "orig_mcd": 78328,
+  "new_mcd": 76960,
+  "orig_wtb": 135296,
+  "new_wtb": 1052800,
+  "orig_dat": 102400,
+  "new_dat": 98304,
+  "orig_dtt": 143360,
+  "new_dtt": 1060864,
+  "bbox_y": [
+   -27,
+   8
+  ],
+  "texid": 302225127,
+  "sec": 0.22
+ },
+ {
+  "name": "ckmsg_p210_us",
+  "glyphs": 554,
+  "atlas": [
+   1024,
+   1024
+  ],
+  "dds": 1048576,
+  "orig_mcd": 65172,
+  "new_mcd": 64878,
+  "orig_wtb": 135296,
+  "new_wtb": 1052800,
+  "orig_dat": 90112,
+  "new_dat": 90112,
+  "orig_dtt": 143360,
+  "new_dtt": 1060864,
+  "bbox_y": [
+   -27,
+   8
+  ],
+  "texid": 1892201451,
+  "sec": 0.16
+ },
+ {
+  "name": "ckmsg_p220_us",
+  "glyphs": 667,
+  "atlas": [
+   1024,
+   1024
+  ],
+  "dds": 1048576,
+  "orig_mcd": 80840,
+  "new_mcd": 78474,
+  "orig_wtb": 135296,
+  "new_wtb": 1052800,
+  "orig_dat": 106496,
+  "new_dat": 106496,
+  "orig_dtt": 143360,
+  "new_dtt": 1060864,
+  "bbox_y": [
+   -27,
+   8
+  ],
+  "texid": 1652366341,
+  "sec": 0.18
+ },
+ {
+  "name": "ckmsg_p230_us",
+  "glyphs": 676,
+  "atlas": [
+   1024,
+   1024
+  ],
+  "dds": 1048576,
+  "orig_mcd": 87020,
+  "new_mcd": 82918,
+  "orig_wtb": 135296,
+  "new_wtb": 1052800,
+  "orig_dat": 114688,
+  "new_dat": 110592,
+  "orig_dtt": 143360,
+  "new_dtt": 1060864,
+  "bbox_y": [
+   -27,
+   8
+  ],
+  "texid": 1522629472,
+  "sec": 0.18
+ },
+ {
+  "name": "ckmsg_p2d0_us",
+  "glyphs": 692,
+  "atlas": [
+   1024,
+   1024
+  ],
+  "dds": 1048576,
+  "orig_mcd": 77872,
+  "new_mcd": 78132,
+  "orig_wtb": 135296,
+  "new_wtb": 1052800,
+  "orig_dat": 106496,
+  "new_dat": 106496,
+  "orig_dtt": 143360,
+  "new_dtt": 1060864,
+  "bbox_y": [
+   -27,
+   8
+  ],
+  "texid": 203115643,
+  "sec": 0.17
+ },
+ {
+  "name": "ckmsg_p310_us",
+  "glyphs": 631,
+  "atlas": [
+   1024,
+   1024
+  ],
+  "dds": 1048576,
+  "orig_mcd": 78232,
+  "new_mcd": 75342,
+  "orig_wtb": 135296,
+  "new_wtb": 1052800,
+  "orig_dat": 106496,
+  "new_dat": 102400,
+  "orig_dtt": 143360,
+  "new_dtt": 1060864,
+  "bbox_y": [
+   -27,
+   8
+  ],
+  "texid": 1302895195,
+  "sec": 0.21
+ },
+ {
+  "name": "ckmsg_p320_us",
+  "glyphs": 605,
+  "atlas": [
+   1024,
+   1024
+  ],
+  "dds": 1048576,
+  "orig_mcd": 71760,
+  "new_mcd": 70724,
+  "orig_wtb": 135296,
+  "new_wtb": 1052800,
+  "orig_dat": 94208,
+  "new_dat": 94208,
+  "orig_dtt": 143360,
+  "new_dtt": 1060864,
+  "bbox_y": [
+   -27,
+   8
+  ],
+  "texid": 1595749813,
+  "sec": 0.17
+ },
+ {
+  "name": "ckmsg_p330_us",
+  "glyphs": 597,
+  "atlas": [
+   1024,
+   1024
+  ],
+  "dds": 1048576,
+  "orig_mcd": 72008,
+  "new_mcd": 70360,
+  "orig_wtb": 135296,
+  "new_wtb": 1052800,
+  "orig_dat": 94208,
+  "new_dat": 94208,
+  "orig_dtt": 143360,
+  "new_dtt": 1060864,
+  "bbox_y": [
+   -27,
+   8
+  ],
+  "texid": 1738625744,
+  "sec": 0.17
+ },
+ {
+  "name": "ckmsg_p340_us",
+  "glyphs": 539,
+  "atlas": [
+   1024,
+   1024
+  ],
+  "dds": 1048576,
+  "orig_mcd": 64272,
+  "new_mcd": 63732,
+  "orig_wtb": 135296,
+  "new_wtb": 1052800,
+  "orig_dat": 86016,
+  "new_dat": 86016,
+  "orig_dtt": 143360,
+  "new_dtt": 1060864,
+  "bbox_y": [
+   -27,
+   8
+  ],
+  "texid": 2054580841,
+  "sec": 0.19
+ },
+ {
+  "name": "ckmsg_p350_us",
+  "glyphs": 678,
+  "atlas": [
+   1024,
+   1024
+  ],
+  "dds": 1048576,
+  "orig_mcd": 85568,
+  "new_mcd": 82206,
+  "orig_wtb": 135296,
+  "new_wtb": 1052800,
+  "orig_dat": 114688,
+  "new_dat": 114688,
+  "orig_dtt": 143360,
+  "new_dtt": 1060864,
+  "bbox_y": [
+   -27,
+   8
+  ],
+  "texid": 1120537868,
+  "sec": 0.18
+ },
+ {
+  "name": "ckmsg_p360_us",
+  "glyphs": 589,
+  "atlas": [
+   1024,
+   1024
+  ],
+  "dds": 1048576,
+  "orig_mcd": 74924,
+  "new_mcd": 72304,
+  "orig_wtb": 135296,
+  "new_wtb": 1052800,
+  "orig_dat": 98304,
+  "new_dat": 94208,
+  "orig_dtt": 143360,
+  "new_dtt": 1060864,
+  "bbox_y": [
+   -27,
+   8
+  ],
+  "texid": 1350542050,
+  "sec": 0.18
+ },
+ {
+  "name": "ckmsg_p370_us",
+  "glyphs": 572,
+  "atlas": [
+   1024,
+   1024
+  ],
+  "dds": 1048576,
+  "orig_mcd": 78732,
+  "new_mcd": 76072,
+  "orig_wtb": 135296,
+  "new_wtb": 1052800,
+  "orig_dat": 106496,
+  "new_dat": 102400,
+  "orig_dtt": 143360,
+  "new_dtt": 1060864,
+  "bbox_y": [
+   -27,
+   8
+  ],
+  "texid": 1757660551,
+  "sec": 0.19
+ },
+ {
+  "name": "ckmsg_p380_us",
+  "glyphs": 566,
+  "atlas": [
+   1024,
+   1024
+  ],
+  "dds": 1048576,
+  "orig_mcd": 69320,
+  "new_mcd": 68934,
+  "orig_wtb": 135296,
+  "new_wtb": 1052800,
+  "orig_dat": 90112,
+  "new_dat": 90112,
+  "orig_dtt": 143360,
+  "new_dtt": 1060864,
+  "bbox_y": [
+   -27,
+   8
+  ],
+  "texid": 815846865,
+  "sec": 0.17
+ },
+ {
+  "name": "ckmsg_p410_us",
+  "glyphs": 696,
+  "atlas": [
+   1024,
+   1024
+  ],
+  "dds": 1048576,
+  "orig_mcd": 84216,
+  "new_mcd": 81120,
+  "orig_wtb": 135296,
+  "new_wtb": 1052800,
+  "orig_dat": 110592,
+  "new_dat": 106496,
+  "orig_dtt": 143360,
+  "new_dtt": 1060864,
+  "bbox_y": [
+   -27,
+   8
+  ],
+  "texid": 2139637323,
+  "sec": 0.18
+ },
+ {
+  "name": "ckmsg_p420_us",
+  "glyphs": 592,
+  "atlas": [
+   1024,
+   1024
+  ],
+  "dds": 1048576,
+  "orig_mcd": 79028,
+  "new_mcd": 74406,
+  "orig_wtb": 135296,
+  "new_wtb": 1052800,
+  "orig_dat": 106496,
+  "new_dat": 102400,
+  "orig_dtt": 143360,
+  "new_dtt": 1060864,
+  "bbox_y": [
+   -27,
+   8
+  ],
+  "texid": 1832774053,
+  "sec": 0.17
+ },
+ {
+  "name": "ckmsg_p430_us",
+  "glyphs": 474,
+  "atlas": [
+   1024,
+   1024
+  ],
+  "dds": 1048576,
+  "orig_mcd": 48584,
+  "new_mcd": 51920,
+  "orig_wtb": 69760,
+  "new_wtb": 1052800,
+  "orig_dat": 65536,
+  "new_dat": 69632,
+  "orig_dtt": 77824,
+  "new_dtt": 1060864,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 1434554048,
+  "sec": 0.14
+ },
+ {
+  "name": "ckmsg_p440_us",
+  "glyphs": 1,
+  "atlas": [
+   256,
+   256
+  ],
+  "dds": 65536,
+  "orig_mcd": 596,
+  "new_mcd": 406,
+  "orig_wtb": 12416,
+  "new_wtb": 69760,
+  "orig_dat": 12288,
+  "new_dat": 12288,
+  "orig_dtt": 20480,
+  "new_dtt": 77824,
+  "bbox_y": [
+   -24,
+   3
+  ],
+  "texid": 1213642361,
+  "sec": 0.01
+ },
+ {
+  "name": "ckmsg_p448_us",
+  "glyphs": 608,
+  "atlas": [
+   1024,
+   1024
+  ],
+  "dds": 1048576,
+  "orig_mcd": 73184,
+  "new_mcd": 71408,
+  "orig_wtb": 135296,
+  "new_wtb": 1052800,
+  "orig_dat": 98304,
+  "new_dat": 98304,
+  "orig_dtt": 143360,
+  "new_dtt": 1060864,
+  "bbox_y": [
+   -27,
+   8
+  ],
+  "texid": 1178986433,
+  "sec": 0.18
+ },
+ {
+  "name": "ckmsg_p458_us",
+  "glyphs": 625,
+  "atlas": [
+   1024,
+   1024
+  ],
+  "dds": 1048576,
+  "orig_mcd": 76292,
+  "new_mcd": 73720,
+  "orig_wtb": 135296,
+  "new_wtb": 1052800,
+  "orig_dat": 102400,
+  "new_dat": 102400,
+  "orig_dtt": 143360,
+  "new_dtt": 1060864,
+  "bbox_y": [
+   -27,
+   8
+  ],
+  "texid": 2130280612,
+  "sec": 0.19
+ },
+ {
+  "name": "ckmsg_p468_us",
+  "glyphs": 566,
+  "atlas": [
+   1024,
+   1024
+  ],
+  "dds": 1048576,
+  "orig_mcd": 65700,
+  "new_mcd": 65922,
+  "orig_wtb": 135296,
+  "new_wtb": 1052800,
+  "orig_dat": 90112,
+  "new_dat": 90112,
+  "orig_dtt": 143360,
+  "new_dtt": 1060864,
+  "bbox_y": [
+   -27,
+   8
+  ],
+  "texid": 1816932170,
+  "sec": 0.16
+ },
+ {
+  "name": "ckmsg_p470_us",
+  "glyphs": 683,
+  "atlas": [
+   1024,
+   1024
+  ],
+  "dds": 1048576,
+  "orig_mcd": 83132,
+  "new_mcd": 82070,
+  "orig_wtb": 135296,
+  "new_wtb": 1052800,
+  "orig_dat": 110592,
+  "new_dat": 110592,
+  "orig_dtt": 143360,
+  "new_dtt": 1060864,
+  "bbox_y": [
+   -27,
+   8
+  ],
+  "texid": 1524832663,
+  "sec": 0.19
+ },
+ {
+  "name": "ckmsg_p510_us",
+  "glyphs": 583,
+  "atlas": [
+   1024,
+   1024
+  ],
+  "dds": 1048576,
+  "orig_mcd": 70320,
+  "new_mcd": 69142,
+  "orig_wtb": 135296,
+  "new_wtb": 1052800,
+  "orig_dat": 94208,
+  "new_dat": 90112,
+  "orig_dtt": 143360,
+  "new_dtt": 1060864,
+  "bbox_y": [
+   -27,
+   8
+  ],
+  "texid": 1122529275,
+  "sec": 0.18
+ },
+ {
+  "name": "ckmsg_p520_us",
+  "glyphs": 581,
+  "atlas": [
+   1024,
+   1024
+  ],
+  "dds": 1048576,
+  "orig_mcd": 71452,
+  "new_mcd": 69526,
+  "orig_wtb": 135296,
+  "new_wtb": 1052800,
+  "orig_dat": 94208,
+  "new_dat": 94208,
+  "orig_dtt": 143360,
+  "new_dtt": 1060864,
+  "bbox_y": [
+   -27,
+   8
+  ],
+  "texid": 1348321301,
+  "sec": 0.16
+ },
+ {
+  "name": "ckmsg_p610_us",
+  "glyphs": 419,
+  "atlas": [
+   1024,
+   1024
+  ],
+  "dds": 1048576,
+  "orig_mcd": 45792,
+  "new_mcd": 48904,
+  "orig_wtb": 69760,
+  "new_wtb": 1052800,
+  "orig_dat": 65536,
+  "new_dat": 65536,
+  "orig_dtt": 77824,
+  "new_dtt": 1060864,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 88610091,
+  "sec": 0.13
+ },
+ {
+  "name": "ckmsg_p710_us",
+  "glyphs": 612,
+  "atlas": [
+   1024,
+   1024
+  ],
+  "dds": 1048576,
+  "orig_mcd": 72540,
+  "new_mcd": 71552,
+  "orig_wtb": 135296,
+  "new_wtb": 1052800,
+  "orig_dat": 94208,
+  "new_dat": 94208,
+  "orig_dtt": 143360,
+  "new_dtt": 1060864,
+  "bbox_y": [
+   -27,
+   8
+  ],
+  "texid": 942161051,
+  "sec": 0.17
+ },
+ {
+  "name": "ckmsg_p720_us",
+  "glyphs": 578,
+  "atlas": [
+   1024,
+   1024
+  ],
+  "dds": 1048576,
+  "orig_mcd": 68796,
+  "new_mcd": 68942,
+  "orig_wtb": 135296,
+  "new_wtb": 1052800,
+  "orig_dat": 90112,
+  "new_dat": 90112,
+  "orig_dtt": 143360,
+  "new_dtt": 1060864,
+  "bbox_y": [
+   -27,
+   8
+  ],
+  "texid": 714969973,
+  "sec": 0.16
+ },
+ {
+  "name": "ckmsg_p730_us",
+  "glyphs": 449,
+  "atlas": [
+   1024,
+   1024
+  ],
+  "dds": 1048576,
+  "orig_mcd": 48612,
+  "new_mcd": 51640,
+  "orig_wtb": 69760,
+  "new_wtb": 1052800,
+  "orig_dat": 65536,
+  "new_dat": 69632,
+  "orig_dtt": 77824,
+  "new_dtt": 1060864,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 304215056,
+  "sec": 0.15
+ },
+ {
+  "name": "ckmsg_p740_us",
+  "glyphs": 446,
+  "atlas": [
+   1024,
+   1024
+  ],
+  "dds": 1048576,
+  "orig_mcd": 48360,
+  "new_mcd": 51374,
+  "orig_wtb": 69760,
+  "new_wtb": 1052800,
+  "orig_dat": 65536,
+  "new_dat": 69632,
+  "orig_dtt": 77824,
+  "new_dtt": 1060864,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 267832489,
+  "sec": 0.14
+ },
+ {
+  "name": "ckmsg_p750_us",
+  "glyphs": 449,
+  "atlas": [
+   1024,
+   1024
+  ],
+  "dds": 1048576,
+  "orig_mcd": 48612,
+  "new_mcd": 51640,
+  "orig_wtb": 69760,
+  "new_wtb": 1052800,
+  "orig_dat": 65536,
+  "new_dat": 69632,
+  "orig_dtt": 77824,
+  "new_dtt": 1060864,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 927640524,
+  "sec": 0.14
+ },
+ {
+  "name": "ckmsg_pa10_us",
+  "glyphs": 478,
+  "atlas": [
+   1024,
+   1024
+  ],
+  "dds": 1048576,
+  "orig_mcd": 56860,
+  "new_mcd": 59700,
+  "orig_wtb": 135296,
+  "new_wtb": 1052800,
+  "orig_dat": 73728,
+  "new_dat": 77824,
+  "orig_dtt": 143360,
+  "new_dtt": 1060864,
+  "bbox_y": [
+   -27,
+   8
+  ],
+  "texid": 259720944,
+  "sec": 0.14
+ },
+ {
+  "name": "ckmsg_pa15_us",
+  "glyphs": 390,
+  "atlas": [
+   1024,
+   1024
+  ],
+  "dds": 1048576,
+  "orig_mcd": 39508,
+  "new_mcd": 45246,
+  "orig_wtb": 135296,
+  "new_wtb": 1052800,
+  "orig_dat": 53248,
+  "new_dat": 61440,
+  "orig_dtt": 143360,
+  "new_dtt": 1060864,
+  "bbox_y": [
+   -27,
+   8
+  ],
+  "texid": 162579483,
+  "sec": 0.14
+ },
+ {
+  "name": "ckmsg_pa50_us",
+  "glyphs": 371,
+  "atlas": [
+   1024,
+   512
+  ],
+  "dds": 524288,
+  "orig_mcd": 35764,
+  "new_mcd": 41232,
+  "orig_wtb": 69760,
+  "new_wtb": 528512,
+  "orig_dat": 53248,
+  "new_dat": 61440,
+  "orig_dtt": 77824,
+  "new_dtt": 536576,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 1675687,
+  "sec": 0.09
+ },
+ {
+  "name": "ckmsg_pa70_us",
+  "glyphs": 284,
+  "atlas": [
+   512,
+   1024
+  ],
+  "dds": 524288,
+  "orig_mcd": 27360,
+  "new_mcd": 31420,
+  "orig_wtb": 69760,
+  "new_wtb": 528512,
+  "orig_dat": 40960,
+  "new_dat": 45056,
+  "orig_dtt": 77824,
+  "new_dtt": 536576,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 705714476,
+  "sec": 0.09
+ },
+ {
+  "name": "ckmsg_pc08_us",
+  "glyphs": 419,
+  "atlas": [
+   1024,
+   1024
+  ],
+  "dds": 1048576,
+  "orig_mcd": 37932,
+  "new_mcd": 43998,
+  "orig_wtb": 69760,
+  "new_wtb": 1052800,
+  "orig_dat": 53248,
+  "new_dat": 57344,
+  "orig_dtt": 77824,
+  "new_dtt": 1060864,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 1125409613,
+  "sec": 0.15
+ },
+ {
+  "name": "ckmsg_pc09_us",
+  "glyphs": 432,
+  "atlas": [
+   1024,
+   1024
+  ],
+  "dds": 1048576,
+  "orig_mcd": 38912,
+  "new_mcd": 45030,
+  "orig_wtb": 69760,
+  "new_wtb": 1052800,
+  "orig_dat": 53248,
+  "new_dat": 61440,
+  "orig_dtt": 77824,
+  "new_dtt": 1060864,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 1121323386,
+  "sec": 0.14
+ },
+ {
+  "name": "ckmsg_pc10_us",
+  "glyphs": 530,
+  "atlas": [
+   1024,
+   1024
+  ],
+  "dds": 1048576,
+  "orig_mcd": 51816,
+  "new_mcd": 59238,
+  "orig_wtb": 69760,
+  "new_wtb": 1052800,
+  "orig_dat": 69632,
+  "new_dat": 77824,
+  "orig_dtt": 77824,
+  "new_dtt": 1060864,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 1975211408,
+  "sec": 0.14
+ },
+ {
+  "name": "ckmsg_pc20_us",
+  "glyphs": 560,
+  "atlas": [
+   1024,
+   1024
+  ],
+  "dds": 1048576,
+  "orig_mcd": 53904,
+  "new_mcd": 62086,
+  "orig_wtb": 69760,
+  "new_wtb": 1052800,
+  "orig_dat": 73728,
+  "new_dat": 81920,
+  "orig_dtt": 77824,
+  "new_dtt": 1060864,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 1729034878,
+  "sec": 0.14
+ },
+ {
+  "name": "ckmsg_pc30_us",
+  "glyphs": 518,
+  "atlas": [
+   1024,
+   1024
+  ],
+  "dds": 1048576,
+  "orig_mcd": 48488,
+  "new_mcd": 56530,
+  "orig_wtb": 135296,
+  "new_wtb": 1052800,
+  "orig_dat": 65536,
+  "new_dat": 73728,
+  "orig_dtt": 143360,
+  "new_dtt": 1060864,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 1605541147,
+  "sec": 0.14
+ },
+ {
+  "name": "ckmsg_pc40_us",
+  "glyphs": 508,
+  "atlas": [
+   1024,
+   1024
+  ],
+  "dds": 1048576,
+  "orig_mcd": 48100,
+  "new_mcd": 56102,
+  "orig_wtb": 69760,
+  "new_wtb": 1052800,
+  "orig_dat": 65536,
+  "new_dat": 73728,
+  "orig_dtt": 77824,
+  "new_dtt": 1060864,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 1113957794,
+  "sec": 0.15
+ },
+ {
+  "name": "ckmsg_pc50_us",
+  "glyphs": 466,
+  "atlas": [
+   1024,
+   1024
+  ],
+  "dds": 1048576,
+  "orig_mcd": 44768,
+  "new_mcd": 52072,
+  "orig_wtb": 69760,
+  "new_wtb": 1052800,
+  "orig_dat": 61440,
+  "new_dat": 69632,
+  "orig_dtt": 77824,
+  "new_dtt": 1060864,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 2061091527,
+  "sec": 0.15
+ },
+ {
+  "name": "ckmsg_pc60_us",
+  "glyphs": 527,
+  "atlas": [
+   1024,
+   1024
+  ],
+  "dds": 1048576,
+  "orig_mcd": 52104,
+  "new_mcd": 59640,
+  "orig_wtb": 69760,
+  "new_wtb": 1052800,
+  "orig_dat": 69632,
+  "new_dat": 77824,
+  "orig_dtt": 77824,
+  "new_dtt": 1060864,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 1751936297,
+  "sec": 0.15
+ },
+ {
+  "name": "ckmsg_pc71_us",
+  "glyphs": 398,
+  "atlas": [
+   1024,
+   1024
+  ],
+  "dds": 1048576,
+  "orig_mcd": 34640,
+  "new_mcd": 40902,
+  "orig_wtb": 69760,
+  "new_wtb": 1052800,
+  "orig_dat": 49152,
+  "new_dat": 57344,
+  "orig_dtt": 77824,
+  "new_dtt": 1060864,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 1360158843,
+  "sec": 0.13
+ },
+ {
+  "name": "ckmsg_pc72_us",
+  "glyphs": 398,
+  "atlas": [
+   1024,
+   1024
+  ],
+  "dds": 1048576,
+  "orig_mcd": 34640,
+  "new_mcd": 40902,
+  "orig_wtb": 69760,
+  "new_wtb": 1052800,
+  "orig_dat": 49152,
+  "new_dat": 57344,
+  "orig_dtt": 77824,
+  "new_dtt": 1060864,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 1398070818,
+  "sec": 0.12
+ },
+ {
+  "name": "ckmsg_pc73_us",
+  "glyphs": 398,
+  "atlas": [
+   1024,
+   1024
+  ],
+  "dds": 1048576,
+  "orig_mcd": 34640,
+  "new_mcd": 40902,
+  "orig_wtb": 69760,
+  "new_wtb": 1052800,
+  "orig_dat": 49152,
+  "new_dat": 57344,
+  "orig_dtt": 77824,
+  "new_dtt": 1060864,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 1385608213,
+  "sec": 0.13
+ },
+ {
+  "name": "ckmsg_pc74_us",
+  "glyphs": 398,
+  "atlas": [
+   1024,
+   1024
+  ],
+  "dds": 1048576,
+  "orig_mcd": 34640,
+  "new_mcd": 40902,
+  "orig_wtb": 69760,
+  "new_wtb": 1052800,
+  "orig_dat": 49152,
+  "new_dat": 57344,
+  "orig_dtt": 77824,
+  "new_dtt": 1060864,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 1473880720,
+  "sec": 0.12
+ },
+ {
+  "name": "ckmsg_pc75_us",
+  "glyphs": 401,
+  "atlas": [
+   1024,
+   1024
+  ],
+  "dds": 1048576,
+  "orig_mcd": 34844,
+  "new_mcd": 41144,
+  "orig_wtb": 69760,
+  "new_wtb": 1052800,
+  "orig_dat": 49152,
+  "new_dat": 57344,
+  "orig_dtt": 77824,
+  "new_dtt": 1060864,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 1444661415,
+  "sec": 0.13
+ },
+ {
+  "name": "ckmsg_pd10_us",
+  "glyphs": 457,
+  "atlas": [
+   1024,
+   1024
+  ],
+  "dds": 1048576,
+  "orig_mcd": 43600,
+  "new_mcd": 49758,
+  "orig_wtb": 135296,
+  "new_wtb": 1052800,
+  "orig_dat": 57344,
+  "new_dat": 65536,
+  "orig_dtt": 143360,
+  "new_dtt": 1060864,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 1201375616,
+  "sec": 0.13
+ },
+ {
+  "name": "ckmsg_pd20_us",
+  "glyphs": 410,
+  "atlas": [
+   1024,
+   1024
+  ],
+  "dds": 1048576,
+  "orig_mcd": 39248,
+  "new_mcd": 45228,
+  "orig_wtb": 135296,
+  "new_wtb": 1052800,
+  "orig_dat": 53248,
+  "new_dat": 61440,
+  "orig_dtt": 143360,
+  "new_dtt": 1060864,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 1429087854,
+  "sec": 0.14
+ },
+ {
+  "name": "ckmsg_pd21_us",
+  "glyphs": 123,
+  "atlas": [
+   512,
+   512
+  ],
+  "dds": 262144,
+  "orig_mcd": 8440,
+  "new_mcd": 10442,
+  "orig_wtb": 69760,
+  "new_wtb": 266368,
+  "orig_dat": 20480,
+  "new_dat": 20480,
+  "orig_dtt": 77824,
+  "new_dtt": 274432,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 1424772185,
+  "sec": 0.04
+ },
+ {
+  "name": "ckmsg_pd30_us",
+  "glyphs": 473,
+  "atlas": [
+   1024,
+   1024
+  ],
+  "dds": 1048576,
+  "orig_mcd": 49724,
+  "new_mcd": 54070,
+  "orig_wtb": 135296,
+  "new_wtb": 1052800,
+  "orig_dat": 69632,
+  "new_dat": 73728,
+  "orig_dtt": 143360,
+  "new_dtt": 1060864,
+  "bbox_y": [
+   -27,
+   8
+  ],
+  "texid": 1838301451,
+  "sec": 0.15
+ },
+ {
+  "name": "ckmsg_pd40_us",
+  "glyphs": 477,
+  "atlas": [
+   1024,
+   1024
+  ],
+  "dds": 1048576,
+  "orig_mcd": 48688,
+  "new_mcd": 53536,
+  "orig_wtb": 135296,
+  "new_wtb": 1052800,
+  "orig_dat": 65536,
+  "new_dat": 73728,
+  "orig_dtt": 143360,
+  "new_dtt": 1060864,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 1883601330,
+  "sec": 0.14
+ },
+ {
+  "name": "ckmsg_pd50_us",
+  "glyphs": 504,
+  "atlas": [
+   1024,
+   1024
+  ],
+  "dds": 1048576,
+  "orig_mcd": 52736,
+  "new_mcd": 57514,
+  "orig_wtb": 135296,
+  "new_wtb": 1052800,
+  "orig_dat": 69632,
+  "new_dat": 77824,
+  "orig_dtt": 143360,
+  "new_dtt": 1060864,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 1224285911,
+  "sec": 0.16
+ },
+ {
+  "name": "ckmsg_pd60_us",
+  "glyphs": 496,
+  "atlas": [
+   1024,
+   1024
+  ],
+  "dds": 1048576,
+  "orig_mcd": 47248,
+  "new_mcd": 54928,
+  "orig_wtb": 135296,
+  "new_wtb": 1052800,
+  "orig_dat": 65536,
+  "new_dat": 73728,
+  "orig_dtt": 143360,
+  "new_dtt": 1060864,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 1514975545,
+  "sec": 0.13
+ },
+ {
+  "name": "ckmsg_pd71_us",
+  "glyphs": 371,
+  "atlas": [
+   1024,
+   512
+  ],
+  "dds": 524288,
+  "orig_mcd": 33048,
+  "new_mcd": 38012,
+  "orig_wtb": 69760,
+  "new_wtb": 528512,
+  "orig_dat": 49152,
+  "new_dat": 53248,
+  "orig_dtt": 77824,
+  "new_dtt": 536576,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 1664269419,
+  "sec": 0.09
+ },
+ {
+  "name": "ckmsg_pd72_us",
+  "glyphs": 370,
+  "atlas": [
+   1024,
+   512
+  ],
+  "dds": 524288,
+  "orig_mcd": 33100,
+  "new_mcd": 37982,
+  "orig_wtb": 69760,
+  "new_wtb": 528512,
+  "orig_dat": 49152,
+  "new_dat": 53248,
+  "orig_dtt": 77824,
+  "new_dtt": 536576,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 1634992690,
+  "sec": 0.09
+ },
+ {
+  "name": "ckmsg_pd73_us",
+  "glyphs": 368,
+  "atlas": [
+   1024,
+   512
+  ],
+  "dds": 524288,
+  "orig_mcd": 33016,
+  "new_mcd": 37848,
+  "orig_wtb": 69760,
+  "new_wtb": 528512,
+  "orig_dat": 49152,
+  "new_dat": 53248,
+  "orig_dtt": 77824,
+  "new_dtt": 536576,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 1622566917,
+  "sec": 0.09
+ },
+ {
+  "name": "ckmsg_pd74_us",
+  "glyphs": 368,
+  "atlas": [
+   1024,
+   512
+  ],
+  "dds": 524288,
+  "orig_mcd": 32812,
+  "new_mcd": 37750,
+  "orig_wtb": 69760,
+  "new_wtb": 528512,
+  "orig_dat": 49152,
+  "new_dat": 53248,
+  "orig_dtt": 77824,
+  "new_dtt": 536576,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 1710849664,
+  "sec": 0.08
+ },
+ {
+  "name": "ckmsg_pd75_us",
+  "glyphs": 368,
+  "atlas": [
+   1024,
+   512
+  ],
+  "dds": 524288,
+  "orig_mcd": 33016,
+  "new_mcd": 37848,
+  "orig_wtb": 69760,
+  "new_wtb": 528512,
+  "orig_dat": 49152,
+  "new_dat": 53248,
+  "orig_dtt": 77824,
+  "new_dtt": 536576,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 1681593527,
+  "sec": 0.08
+ },
+ {
+  "name": "ckmsg_pe01_us",
+  "glyphs": 325,
+  "atlas": [
+   512,
+   1024
+  ],
+  "dds": 524288,
+  "orig_mcd": 34360,
+  "new_mcd": 37576,
+  "orig_wtb": 69760,
+  "new_wtb": 528512,
+  "orig_dat": 49152,
+  "new_dat": 53248,
+  "orig_dtt": 77824,
+  "new_dtt": 536576,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 1132834146,
+  "sec": 0.09
+ },
+ {
+  "name": "ckmsg_pe02_us",
+  "glyphs": 319,
+  "atlas": [
+   512,
+   1024
+  ],
+  "dds": 524288,
+  "orig_mcd": 32936,
+  "new_mcd": 36436,
+  "orig_wtb": 69760,
+  "new_wtb": 528512,
+  "orig_dat": 49152,
+  "new_dat": 49152,
+  "orig_dtt": 77824,
+  "new_dtt": 536576,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 1103303483,
+  "sec": 0.09
+ },
+ {
+  "name": "ckmsg_pe03_us",
+  "glyphs": 325,
+  "atlas": [
+   512,
+   1024
+  ],
+  "dds": 524288,
+  "orig_mcd": 34360,
+  "new_mcd": 37576,
+  "orig_wtb": 69760,
+  "new_wtb": 528512,
+  "orig_dat": 49152,
+  "new_dat": 53248,
+  "orig_dtt": 77824,
+  "new_dtt": 536576,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 1073838348,
+  "sec": 0.09
+ },
+ {
+  "name": "ckmsg_pe04_us",
+  "glyphs": 325,
+  "atlas": [
+   512,
+   1024
+  ],
+  "dds": 524288,
+  "orig_mcd": 34360,
+  "new_mcd": 37576,
+  "orig_wtb": 69760,
+  "new_wtb": 528512,
+  "orig_dat": 49152,
+  "new_dat": 53248,
+  "orig_dtt": 77824,
+  "new_dtt": 536576,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 1162768265,
+  "sec": 0.08
+ },
+ {
+  "name": "ckmsg_pe05_us",
+  "glyphs": 330,
+  "atlas": [
+   512,
+   1024
+  ],
+  "dds": 524288,
+  "orig_mcd": 34572,
+  "new_mcd": 37984,
+  "orig_wtb": 69760,
+  "new_wtb": 528512,
+  "orig_dat": 49152,
+  "new_dat": 53248,
+  "orig_dtt": 77824,
+  "new_dtt": 536576,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 1150027198,
+  "sec": 0.09
+ },
+ {
+  "name": "ckmsg_pe06_us",
+  "glyphs": 334,
+  "atlas": [
+   512,
+   1024
+  ],
+  "dds": 524288,
+  "orig_mcd": 34728,
+  "new_mcd": 38196,
+  "orig_wtb": 69760,
+  "new_wtb": 528512,
+  "orig_dat": 49152,
+  "new_dat": 53248,
+  "orig_dtt": 77824,
+  "new_dtt": 536576,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 1187691495,
+  "sec": 0.09
+ },
+ {
+  "name": "ckmsg_pe07_us",
+  "glyphs": 329,
+  "atlas": [
+   512,
+   1024
+  ],
+  "dds": 524288,
+  "orig_mcd": 34516,
+  "new_mcd": 37788,
+  "orig_wtb": 69760,
+  "new_wtb": 528512,
+  "orig_dat": 49152,
+  "new_dat": 53248,
+  "orig_dtt": 77824,
+  "new_dtt": 536576,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 1191760336,
+  "sec": 0.09
+ },
+ {
+  "name": "ckmsg_pe08_us",
+  "glyphs": 329,
+  "atlas": [
+   512,
+   1024
+  ],
+  "dds": 524288,
+  "orig_mcd": 34516,
+  "new_mcd": 37788,
+  "orig_wtb": 69760,
+  "new_wtb": 528512,
+  "orig_dat": 49152,
+  "new_dat": 53248,
+  "orig_dtt": 77824,
+  "new_dtt": 536576,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 1280612077,
+  "sec": 0.09
+ },
+ {
+  "name": "ckmsg_pe09_us",
+  "glyphs": 330,
+  "atlas": [
+   512,
+   1024
+  ],
+  "dds": 524288,
+  "orig_mcd": 34460,
+  "new_mcd": 37836,
+  "orig_wtb": 69760,
+  "new_wtb": 528512,
+  "orig_dat": 49152,
+  "new_dat": 53248,
+  "orig_dtt": 77824,
+  "new_dtt": 536576,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 1301740762,
+  "sec": 0.09
+ },
+ {
+  "name": "ckmsg_pe10_us",
+  "glyphs": 330,
+  "atlas": [
+   512,
+   1024
+  ],
+  "dds": 524288,
+  "orig_mcd": 34460,
+  "new_mcd": 37836,
+  "orig_wtb": 69760,
+  "new_wtb": 528512,
+  "orig_dat": 49152,
+  "new_dat": 53248,
+  "orig_dtt": 77824,
+  "new_dtt": 536576,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 2063310896,
+  "sec": 0.08
+ },
+ {
+  "name": "ckmsg_pe11_us",
+  "glyphs": 330,
+  "atlas": [
+   512,
+   1024
+  ],
+  "dds": 524288,
+  "orig_mcd": 34460,
+  "new_mcd": 37836,
+  "orig_wtb": 69760,
+  "new_wtb": 528512,
+  "orig_dat": 49152,
+  "new_dat": 53248,
+  "orig_dtt": 77824,
+  "new_dtt": 536576,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 2067384839,
+  "sec": 0.08
+ },
+ {
+  "name": "ckmsg_pe12_us",
+  "glyphs": 325,
+  "atlas": [
+   512,
+   1024
+  ],
+  "dds": 524288,
+  "orig_mcd": 34404,
+  "new_mcd": 37576,
+  "orig_wtb": 69760,
+  "new_wtb": 528512,
+  "orig_dat": 49152,
+  "new_dat": 53248,
+  "orig_dtt": 77824,
+  "new_dtt": 536576,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 2038395998,
+  "sec": 0.08
+ },
+ {
+  "name": "ckmsg_pe13_us",
+  "glyphs": 325,
+  "atlas": [
+   512,
+   1024
+  ],
+  "dds": 524288,
+  "orig_mcd": 34404,
+  "new_mcd": 37576,
+  "orig_wtb": 69760,
+  "new_wtb": 528512,
+  "orig_dat": 49152,
+  "new_dat": 53248,
+  "orig_dtt": 77824,
+  "new_dtt": 536576,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 2025660009,
+  "sec": 0.09
+ },
+ {
+  "name": "ckmsg_pe14_us",
+  "glyphs": 325,
+  "atlas": [
+   512,
+   1024
+  ],
+  "dds": 524288,
+  "orig_mcd": 34404,
+  "new_mcd": 37576,
+  "orig_wtb": 69760,
+  "new_wtb": 528512,
+  "orig_dat": 49152,
+  "new_dat": 53248,
+  "orig_dtt": 77824,
+  "new_dtt": 536576,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 2113013996,
+  "sec": 0.08
+ },
+ {
+  "name": "ckmsg_pe15_us",
+  "glyphs": 326,
+  "atlas": [
+   512,
+   1024
+  ],
+  "dds": 524288,
+  "orig_mcd": 34516,
+  "new_mcd": 37686,
+  "orig_wtb": 69760,
+  "new_wtb": 528512,
+  "orig_dat": 49152,
+  "new_dat": 53248,
+  "orig_dtt": 77824,
+  "new_dtt": 536576,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 2083545819,
+  "sec": 0.09
+ },
+ {
+  "name": "ckmsg_pe16_us",
+  "glyphs": 326,
+  "atlas": [
+   512,
+   1024
+  ],
+  "dds": 524288,
+  "orig_mcd": 34516,
+  "new_mcd": 37686,
+  "orig_wtb": 69760,
+  "new_wtb": 528512,
+  "orig_dat": 49152,
+  "new_dat": 53248,
+  "orig_dtt": 77824,
+  "new_dtt": 536576,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 2121718914,
+  "sec": 0.08
+ },
+ {
+  "name": "ckmsg_pe17_us",
+  "glyphs": 320,
+  "atlas": [
+   512,
+   1024
+  ],
+  "dds": 524288,
+  "orig_mcd": 33092,
+  "new_mcd": 36546,
+  "orig_wtb": 69760,
+  "new_wtb": 528512,
+  "orig_dat": 49152,
+  "new_dat": 49152,
+  "orig_dtt": 77824,
+  "new_dtt": 536576,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 2142549685,
+  "sec": 0.08
+ },
+ {
+  "name": "ckmsg_pe18_us",
+  "glyphs": 337,
+  "atlas": [
+   512,
+   1024
+  ],
+  "dds": 524288,
+  "orig_mcd": 35836,
+  "new_mcd": 39338,
+  "orig_wtb": 69760,
+  "new_wtb": 528512,
+  "orig_dat": 49152,
+  "new_dat": 53248,
+  "orig_dtt": 77824,
+  "new_dtt": 536576,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 1961423240,
+  "sec": 0.09
+ },
+ {
+  "name": "ckmsg_pe19_us",
+  "glyphs": 337,
+  "atlas": [
+   512,
+   1024
+  ],
+  "dds": 524288,
+  "orig_mcd": 35836,
+  "new_mcd": 39338,
+  "orig_wtb": 69760,
+  "new_wtb": 528512,
+  "orig_dat": 49152,
+  "new_dat": 53248,
+  "orig_dtt": 77824,
+  "new_dtt": 536576,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 1965726655,
+  "sec": 0.08
+ },
+ {
+  "name": "ckmsg_pe20_us",
+  "glyphs": 331,
+  "atlas": [
+   512,
+   1024
+  ],
+  "dds": 524288,
+  "orig_mcd": 34460,
+  "new_mcd": 38198,
+  "orig_wtb": 69760,
+  "new_wtb": 528512,
+  "orig_dat": 49152,
+  "new_dat": 53248,
+  "orig_dtt": 77824,
+  "new_dtt": 536576,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 1749946334,
+  "sec": 0.08
+ },
+ {
+  "name": "ckmsg_pe21_us",
+  "glyphs": 339,
+  "atlas": [
+   512,
+   1024
+  ],
+  "dds": 524288,
+  "orig_mcd": 35004,
+  "new_mcd": 38998,
+  "orig_wtb": 69760,
+  "new_wtb": 528512,
+  "orig_dat": 49152,
+  "new_dat": 53248,
+  "orig_dtt": 77824,
+  "new_dtt": 536576,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 1770808809,
+  "sec": 0.11
+ },
+ {
+  "name": "ckmsg_pe22_us",
+  "glyphs": 339,
+  "atlas": [
+   512,
+   1024
+  ],
+  "dds": 524288,
+  "orig_mcd": 35004,
+  "new_mcd": 38998,
+  "orig_wtb": 69760,
+  "new_wtb": 528512,
+  "orig_dat": 49152,
+  "new_dat": 53248,
+  "orig_dtt": 77824,
+  "new_dtt": 536576,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 1808456624,
+  "sec": 0.09
+ },
+ {
+  "name": "ckmsg_pe23_us",
+  "glyphs": 339,
+  "atlas": [
+   512,
+   1024
+  ],
+  "dds": 524288,
+  "orig_mcd": 35004,
+  "new_mcd": 38998,
+  "orig_wtb": 69760,
+  "new_wtb": 528512,
+  "orig_dat": 49152,
+  "new_dat": 53248,
+  "orig_dtt": 77824,
+  "new_dtt": 536576,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 1778954631,
+  "sec": 0.08
+ },
+ {
+  "name": "ckmsg_pe24_us",
+  "glyphs": 339,
+  "atlas": [
+   512,
+   1024
+  ],
+  "dds": 524288,
+  "orig_mcd": 35004,
+  "new_mcd": 38998,
+  "orig_wtb": 69760,
+  "new_wtb": 528512,
+  "orig_dat": 49152,
+  "new_dat": 53248,
+  "orig_dtt": 77824,
+  "new_dtt": 536576,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 1866966786,
+  "sec": 0.09
+ },
+ {
+  "name": "ckmsg_pe25_us",
+  "glyphs": 339,
+  "atlas": [
+   512,
+   1024
+  ],
+  "dds": 524288,
+  "orig_mcd": 35004,
+  "new_mcd": 38998,
+  "orig_wtb": 69760,
+  "new_wtb": 528512,
+  "orig_dat": 49152,
+  "new_dat": 53248,
+  "orig_dtt": 77824,
+  "new_dtt": 536576,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 1854262581,
+  "sec": 0.1
+ },
+ {
+  "name": "ckmsg_pe26_us",
+  "glyphs": 338,
+  "atlas": [
+   512,
+   1024
+  ],
+  "dds": 524288,
+  "orig_mcd": 34904,
+  "new_mcd": 38934,
+  "orig_wtb": 69760,
+  "new_wtb": 528512,
+  "orig_dat": 49152,
+  "new_dat": 53248,
+  "orig_dtt": 77824,
+  "new_dtt": 536576,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 1824748396,
+  "sec": 0.08
+ },
+ {
+  "name": "ckmsg_pe27_us",
+  "glyphs": 338,
+  "atlas": [
+   512,
+   1024
+  ],
+  "dds": 524288,
+  "orig_mcd": 34904,
+  "new_mcd": 38934,
+  "orig_wtb": 69760,
+  "new_wtb": 528512,
+  "orig_dat": 49152,
+  "new_dat": 53248,
+  "orig_dtt": 77824,
+  "new_dtt": 536576,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 1828788571,
+  "sec": 0.09
+ },
+ {
+  "name": "ckmsg_pe28_us",
+  "glyphs": 339,
+  "atlas": [
+   512,
+   1024
+  ],
+  "dds": 524288,
+  "orig_mcd": 34904,
+  "new_mcd": 38982,
+  "orig_wtb": 69760,
+  "new_wtb": 528512,
+  "orig_dat": 49152,
+  "new_dat": 53248,
+  "orig_dtt": 77824,
+  "new_dtt": 536576,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 1717395046,
+  "sec": 0.08
+ },
+ {
+  "name": "ckmsg_pe29_us",
+  "glyphs": 338,
+  "atlas": [
+   512,
+   1024
+  ],
+  "dds": 524288,
+  "orig_mcd": 34904,
+  "new_mcd": 38934,
+  "orig_wtb": 69760,
+  "new_wtb": 528512,
+  "orig_dat": 49152,
+  "new_dat": 53248,
+  "orig_dtt": 77824,
+  "new_dtt": 536576,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 1738486865,
+  "sec": 0.08
+ },
+ {
+  "name": "ckmsg_pe30_us",
+  "glyphs": 338,
+  "atlas": [
+   512,
+   1024
+  ],
+  "dds": 524288,
+  "orig_mcd": 34904,
+  "new_mcd": 38934,
+  "orig_wtb": 69760,
+  "new_wtb": 528512,
+  "orig_dat": 49152,
+  "new_dat": 53248,
+  "orig_dtt": 77824,
+  "new_dtt": 536576,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 1358063803,
+  "sec": 0.1
+ },
+ {
+  "name": "ckmsg_pe31_us",
+  "glyphs": 321,
+  "atlas": [
+   512,
+   1024
+  ],
+  "dds": 524288,
+  "orig_mcd": 33436,
+  "new_mcd": 36846,
+  "orig_wtb": 69760,
+  "new_wtb": 528512,
+  "orig_dat": 49152,
+  "new_dat": 53248,
+  "orig_dtt": 77824,
+  "new_dtt": 536576,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 1362100876,
+  "sec": 0.09
+ },
+ {
+  "name": "ckmsg_pe32_us",
+  "glyphs": 321,
+  "atlas": [
+   512,
+   1024
+  ],
+  "dds": 524288,
+  "orig_mcd": 33436,
+  "new_mcd": 36846,
+  "orig_wtb": 69760,
+  "new_wtb": 528512,
+  "orig_dat": 49152,
+  "new_dat": 53248,
+  "orig_dtt": 77824,
+  "new_dtt": 536576,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 1400290517,
+  "sec": 0.09
+ },
+ {
+  "name": "ckmsg_pe33_us",
+  "glyphs": 321,
+  "atlas": [
+   512,
+   1024
+  ],
+  "dds": 524288,
+  "orig_mcd": 33436,
+  "new_mcd": 36846,
+  "orig_wtb": 69760,
+  "new_wtb": 528512,
+  "orig_dat": 49152,
+  "new_dat": 53248,
+  "orig_dtt": 77824,
+  "new_dtt": 536576,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 1387583202,
+  "sec": 0.09
+ },
+ {
+  "name": "ckmsg_pe34_us",
+  "glyphs": 321,
+  "atlas": [
+   512,
+   1024
+  ],
+  "dds": 524288,
+  "orig_mcd": 33436,
+  "new_mcd": 36846,
+  "orig_wtb": 69760,
+  "new_wtb": 528512,
+  "orig_dat": 49152,
+  "new_dat": 53248,
+  "orig_dtt": 77824,
+  "new_dtt": 536576,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 1476116583,
+  "sec": 0.08
+ },
+ {
+  "name": "ckmsg_pe35_us",
+  "glyphs": 321,
+  "atlas": [
+   512,
+   1024
+  ],
+  "dds": 524288,
+  "orig_mcd": 33436,
+  "new_mcd": 36846,
+  "orig_wtb": 69760,
+  "new_wtb": 528512,
+  "orig_dat": 49152,
+  "new_dat": 53248,
+  "orig_dtt": 77824,
+  "new_dtt": 536576,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 1446619728,
+  "sec": 0.09
+ },
+ {
+  "name": "ckmsg_pe36_us",
+  "glyphs": 321,
+  "atlas": [
+   512,
+   1024
+  ],
+  "dds": 524288,
+  "orig_mcd": 33428,
+  "new_mcd": 36846,
+  "orig_wtb": 69760,
+  "new_wtb": 528512,
+  "orig_dat": 49152,
+  "new_dat": 53248,
+  "orig_dtt": 77824,
+  "new_dtt": 536576,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 1417614345,
+  "sec": 0.08
+ },
+ {
+  "name": "ckmsg_pe37_us",
+  "glyphs": 321,
+  "atlas": [
+   512,
+   1024
+  ],
+  "dds": 524288,
+  "orig_mcd": 33428,
+  "new_mcd": 36846,
+  "orig_wtb": 69760,
+  "new_wtb": 528512,
+  "orig_dat": 49152,
+  "new_dat": 53248,
+  "orig_dtt": 77824,
+  "new_dtt": 536576,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 1438481982,
+  "sec": 0.09
+ },
+ {
+  "name": "ckmsg_pe38_us",
+  "glyphs": 321,
+  "atlas": [
+   512,
+   1024
+  ],
+  "dds": 524288,
+  "orig_mcd": 33428,
+  "new_mcd": 36846,
+  "orig_wtb": 69760,
+  "new_wtb": 528512,
+  "orig_dat": 49152,
+  "new_dat": 53248,
+  "orig_dtt": 77824,
+  "new_dtt": 536576,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 1591818499,
+  "sec": 0.08
+ },
+ {
+  "name": "ckmsg_pe39_us",
+  "glyphs": 321,
+  "atlas": [
+   512,
+   1024
+  ],
+  "dds": 524288,
+  "orig_mcd": 33428,
+  "new_mcd": 36846,
+  "orig_wtb": 69760,
+  "new_wtb": 528512,
+  "orig_dat": 49152,
+  "new_dat": 53248,
+  "orig_dtt": 77824,
+  "new_dtt": 536576,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 1596150580,
+  "sec": 0.09
+ },
+ {
+  "name": "ckmsg_pe40_us",
+  "glyphs": 322,
+  "atlas": [
+   512,
+   1024
+  ],
+  "dds": 524288,
+  "orig_mcd": 33568,
+  "new_mcd": 36984,
+  "orig_wtb": 69760,
+  "new_wtb": 528512,
+  "orig_dat": 49152,
+  "new_dat": 53248,
+  "orig_dtt": 77824,
+  "new_dtt": 536576,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 1294290946,
+  "sec": 0.08
+ },
+ {
+  "name": "ckmsg_pe41_us",
+  "glyphs": 325,
+  "atlas": [
+   512,
+   1024
+  ],
+  "dds": 524288,
+  "orig_mcd": 33584,
+  "new_mcd": 37058,
+  "orig_wtb": 69760,
+  "new_wtb": 528512,
+  "orig_dat": 49152,
+  "new_dat": 53248,
+  "orig_dtt": 77824,
+  "new_dtt": 536576,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 1290222133,
+  "sec": 0.09
+ },
+ {
+  "name": "ckmsg_pe42_us",
+  "glyphs": 325,
+  "atlas": [
+   512,
+   1024
+  ],
+  "dds": 524288,
+  "orig_mcd": 33584,
+  "new_mcd": 37058,
+  "orig_wtb": 69760,
+  "new_wtb": 528512,
+  "orig_dat": 49152,
+  "new_dat": 53248,
+  "orig_dtt": 77824,
+  "new_dtt": 536576,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 1319208044,
+  "sec": 0.08
+ },
+ {
+  "name": "ckmsg_pe43_us",
+  "glyphs": 326,
+  "atlas": [
+   512,
+   1024
+  ],
+  "dds": 524288,
+  "orig_mcd": 33528,
+  "new_mcd": 37106,
+  "orig_wtb": 69760,
+  "new_wtb": 528512,
+  "orig_dat": 49152,
+  "new_dat": 53248,
+  "orig_dtt": 77824,
+  "new_dtt": 536576,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 1331949147,
+  "sec": 0.08
+ },
+ {
+  "name": "ckmsg_pe44_us",
+  "glyphs": 326,
+  "atlas": [
+   512,
+   1024
+  ],
+  "dds": 524288,
+  "orig_mcd": 33528,
+  "new_mcd": 37106,
+  "orig_wtb": 69760,
+  "new_wtb": 528512,
+  "orig_dat": 49152,
+  "new_dat": 53248,
+  "orig_dtt": 77824,
+  "new_dtt": 536576,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 1244461278,
+  "sec": 0.08
+ },
+ {
+  "name": "ckmsg_pe45_us",
+  "glyphs": 321,
+  "atlas": [
+   512,
+   1024
+  ],
+  "dds": 524288,
+  "orig_mcd": 33472,
+  "new_mcd": 36846,
+  "orig_wtb": 69760,
+  "new_wtb": 528512,
+  "orig_dat": 49152,
+  "new_dat": 53248,
+  "orig_dtt": 77824,
+  "new_dtt": 536576,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 1273926377,
+  "sec": 0.08
+ },
+ {
+  "name": "ckmsg_pe46_us",
+  "glyphs": 321,
+  "atlas": [
+   512,
+   1024
+  ],
+  "dds": 524288,
+  "orig_mcd": 33472,
+  "new_mcd": 36846,
+  "orig_wtb": 69760,
+  "new_wtb": 528512,
+  "orig_dat": 49152,
+  "new_dat": 53248,
+  "orig_dtt": 77824,
+  "new_dtt": 536576,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 1235758256,
+  "sec": 0.09
+ },
+ {
+  "name": "ckmsg_pe47_us",
+  "glyphs": 322,
+  "atlas": [
+   512,
+   1024
+  ],
+  "dds": 524288,
+  "orig_mcd": 33588,
+  "new_mcd": 36956,
+  "orig_wtb": 69760,
+  "new_wtb": 528512,
+  "orig_dat": 49152,
+  "new_dat": 53248,
+  "orig_dtt": 77824,
+  "new_dtt": 536576,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 1214924423,
+  "sec": 0.08
+ },
+ {
+  "name": "ckmsg_pe48_us",
+  "glyphs": 322,
+  "atlas": [
+   512,
+   1024
+  ],
+  "dds": 524288,
+  "orig_mcd": 33588,
+  "new_mcd": 36956,
+  "orig_wtb": 69760,
+  "new_wtb": 528512,
+  "orig_dat": 49152,
+  "new_dat": 53248,
+  "orig_dtt": 77824,
+  "new_dtt": 536576,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 1127612858,
+  "sec": 0.08
+ },
+ {
+  "name": "ckmsg_pe49_us",
+  "glyphs": 324,
+  "atlas": [
+   512,
+   1024
+  ],
+  "dds": 524288,
+  "orig_mcd": 33572,
+  "new_mcd": 37044,
+  "orig_wtb": 69760,
+  "new_wtb": 528512,
+  "orig_dat": 49152,
+  "new_dat": 53248,
+  "orig_dtt": 77824,
+  "new_dtt": 536576,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 1123314573,
+  "sec": 0.08
+ },
+ {
+  "name": "ckmsg_pe50_us",
+  "glyphs": 324,
+  "atlas": [
+   512,
+   1024
+  ],
+  "dds": 524288,
+  "orig_mcd": 33572,
+  "new_mcd": 37044,
+  "orig_wtb": 69760,
+  "new_wtb": 528512,
+  "orig_dat": 49152,
+  "new_dat": 53248,
+  "orig_dtt": 77824,
+  "new_dtt": 536576,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 1972975463,
+  "sec": 0.08
+ },
+ {
+  "name": "ckmsg_pef1_us",
+  "glyphs": 162,
+  "atlas": [
+   512,
+   512
+  ],
+  "dds": 262144,
+  "orig_mcd": 9656,
+  "new_mcd": 11810,
+  "orig_wtb": 69760,
+  "new_wtb": 266368,
+  "orig_dat": 20480,
+  "new_dat": 20480,
+  "orig_dtt": 77824,
+  "new_dtt": 274432,
+  "bbox_y": [
+   -27,
+   8
+  ],
+  "texid": 769916188,
+  "sec": 0.05
+ },
+ {
+  "name": "ckmsg_pef3_us",
+  "glyphs": 397,
+  "atlas": [
+   1024,
+   1024
+  ],
+  "dds": 1048576,
+  "orig_mcd": 39924,
+  "new_mcd": 45442,
+  "orig_wtb": 135296,
+  "new_wtb": 1052800,
+  "orig_dat": 53248,
+  "new_dat": 61440,
+  "orig_dtt": 143360,
+  "new_dtt": 1060864,
+  "bbox_y": [
+   -27,
+   8
+  ],
+  "texid": 778512754,
+  "sec": 0.13
+ },
+ {
+  "name": "ckmsg_pef4_us",
+  "glyphs": 442,
+  "atlas": [
+   1024,
+   1024
+  ],
+  "dds": 1048576,
+  "orig_mcd": 45024,
+  "new_mcd": 49828,
+  "orig_wtb": 135296,
+  "new_wtb": 1052800,
+  "orig_dat": 65536,
+  "new_dat": 69632,
+  "orig_dtt": 143360,
+  "new_dtt": 1060864,
+  "bbox_y": [
+   -27,
+   8
+  ],
+  "texid": 724058103,
+  "sec": 0.15
+ },
+ {
+  "name": "ckmsg_pef5_us",
+  "glyphs": 506,
+  "atlas": [
+   1024,
+   1024
+  ],
+  "dds": 1048576,
+  "orig_mcd": 51088,
+  "new_mcd": 55890,
+  "orig_wtb": 135296,
+  "new_wtb": 1052800,
+  "orig_dat": 69632,
+  "new_dat": 73728,
+  "orig_dtt": 143360,
+  "new_dtt": 1060864,
+  "bbox_y": [
+   -27,
+   8
+  ],
+  "texid": 720000448,
+  "sec": 0.16
+ },
+ {
+  "name": "ckmsg_pef6_us",
+  "glyphs": 427,
+  "atlas": [
+   1024,
+   1024
+  ],
+  "dds": 1048576,
+  "orig_mcd": 43496,
+  "new_mcd": 48644,
+  "orig_wtb": 135296,
+  "new_wtb": 1052800,
+  "orig_dat": 61440,
+  "new_dat": 65536,
+  "orig_dtt": 143360,
+  "new_dtt": 1060864,
+  "bbox_y": [
+   -27,
+   8
+  ],
+  "texid": 682421145,
+  "sec": 0.14
+ },
+ {
+  "name": "ckmsg_pef7_us",
+  "glyphs": 408,
+  "atlas": [
+   1024,
+   1024
+  ],
+  "dds": 1048576,
+  "orig_mcd": 41920,
+  "new_mcd": 46818,
+  "orig_wtb": 135296,
+  "new_wtb": 1052800,
+  "orig_dat": 57344,
+  "new_dat": 61440,
+  "orig_dtt": 143360,
+  "new_dtt": 1060864,
+  "bbox_y": [
+   -27,
+   8
+  ],
+  "texid": 695108014,
+  "sec": 0.15
+ },
+ {
+  "name": "ckmsg_pf09_us",
+  "glyphs": 133,
+  "atlas": [
+   512,
+   512
+  ],
+  "dds": 262144,
+  "orig_mcd": 5656,
+  "new_mcd": 8406,
+  "orig_wtb": 69760,
+  "new_wtb": 266368,
+  "orig_dat": 16384,
+  "new_dat": 20480,
+  "orig_dtt": 77824,
+  "new_dtt": 274432,
+  "bbox_y": [
+   -27,
+   5
+  ],
+  "texid": 171345418,
+  "sec": 0.04
+ },
+ {
+  "name": "ckmsg_pf10_us",
+  "glyphs": 250,
+  "atlas": [
+   512,
+   1024
+  ],
+  "dds": 524288,
+  "orig_mcd": 17796,
+  "new_mcd": 22078,
+  "orig_wtb": 135296,
+  "new_wtb": 528512,
+  "orig_dat": 28672,
+  "new_dat": 32768,
+  "orig_dtt": 143360,
+  "new_dtt": 536576,
+  "bbox_y": [
+   -27,
+   8
+  ],
+  "texid": 1029429984,
+  "sec": 0.08
+ },
+ {
+  "name": "ckmsg_pf11_us",
+  "glyphs": 63,
+  "atlas": [
+   256,
+   512
+  ],
+  "dds": 131072,
+  "orig_mcd": 7568,
+  "new_mcd": 7672,
+  "orig_wtb": 69760,
+  "new_wtb": 135296,
+  "orig_dat": 8192,
+  "new_dat": 8192,
+  "orig_dtt": 77824,
+  "new_dtt": 143360,
+  "bbox_y": [
+   -26,
+   8
+  ],
+  "texid": 1016705239,
+  "sec": 0.03
+ },
+ {
+  "name": "ckmsg_pf12_us",
+  "glyphs": 203,
+  "atlas": [
+   512,
+   1024
+  ],
+  "dds": 524288,
+  "orig_mcd": 16312,
+  "new_mcd": 18870,
+  "orig_wtb": 135296,
+  "new_wtb": 528512,
+  "orig_dat": 28672,
+  "new_dat": 28672,
+  "orig_dtt": 143360,
+  "new_dtt": 536576,
+  "bbox_y": [
+   -27,
+   8
+  ],
+  "texid": 1054805646,
+  "sec": 0.08
+ },
+ {
+  "name": "ckmsg_pf13_us",
+  "glyphs": 315,
+  "atlas": [
+   512,
+   1024
+  ],
+  "dds": 524288,
+  "orig_mcd": 23524,
+  "new_mcd": 27314,
+  "orig_wtb": 135296,
+  "new_wtb": 528512,
+  "orig_dat": 32768,
+  "new_dat": 36864,
+  "orig_dtt": 143360,
+  "new_dtt": 536576,
+  "bbox_y": [
+   -27,
+   8
+  ],
+  "texid": 1058890937,
+  "sec": 0.08
+ },
+ {
+  "name": "ckmsg_weapon_dlc2_us",
+  "glyphs": 766,
+  "atlas": [
+   2048,
+   512
+  ],
+  "dds": 1048576,
+  "orig_mcd": 75348,
+  "new_mcd": 67684,
+  "orig_wtb": 135296,
+  "new_wtb": 1052800,
+  "orig_dat": 77824,
+  "new_dat": 69632,
+  "orig_dtt": 143360,
+  "new_dtt": 1060864,
+  "bbox_y": [
+   -29,
+   8
+  ],
+  "texid": 378933462,
+  "sec": 0.16
+ },
+ {
+  "name": "ckmsg_weapon_dlc3_us",
+  "glyphs": 783,
+  "atlas": [
+   1024,
+   2048
+  ],
+  "dds": 2097152,
+  "orig_mcd": 80168,
+  "new_mcd": 70502,
+  "orig_wtb": 135296,
+  "new_wtb": 2101376,
+  "orig_dat": 81920,
+  "new_dat": 73728,
+  "orig_dtt": 143360,
+  "new_dtt": 2109440,
+  "bbox_y": [
+   -29,
+   8
+  ],
+  "texid": 391412449,
+  "sec": 0.26
+ },
+ {
+  "name": "ckmsg_weapon_mess_us",
+  "glyphs": 764,
+  "atlas": [
+   2048,
+   512
+  ],
+  "dds": 1048576,
+  "orig_mcd": 71268,
+  "new_mcd": 65796,
+  "orig_wtb": 135296,
+  "new_wtb": 1052800,
+  "orig_dat": 73728,
+  "new_dat": 69632,
+  "orig_dtt": 143360,
+  "new_dtt": 1060864,
+  "bbox_y": [
+   -29,
+   8
+  ],
+  "texid": 130177850,
+  "sec": 0.17
+ }
+]

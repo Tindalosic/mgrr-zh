@@ -1,0 +1,228 @@
+{"i": 7513, "lines": ["Head for the supply drop."], "src": "ckmsg_p091"}
+{"i": 7514, "lines": ["Proceed through the", "checkpoints."], "src": "ckmsg_p091"}
+{"i": 7515, "lines": ["Eliminate the commanding ", "officer in the area."], "src": "ckmsg_p091"}
+{"i": 7516, "lines": ["Use Blade Mode to slice", "through the targets."], "src": "ckmsg_p091"}
+{"i": 7517, "lines": ["Slice through all the targets", "using Blade Mode."], "src": "ckmsg_p091"}
+{"i": 7518, "lines": ["Seize the access code from ", "the enemy."], "src": "ckmsg_p091"}
+{"i": 7519, "lines": ["Enter the access code ", "into the terminal."], "src": "ckmsg_p091"}
+{"i": 7520, "lines": ["Head to the indicated", "waypoint."], "src": "ckmsg_p091"}
+{"i": 7521, "lines": ["Head back to the starting", "point."], "src": "ckmsg_p091"}
+{"i": 7522, "lines": ["Use Ninja Run to cross the", "bridge."], "src": "ckmsg_p091"}
+{"i": 7523, "lines": ["[c/0x8003:5]"], "src": "ckmsg_p091"}
+{"i": 7524, "lines": ["Wide Attack"], "src": "ckmsg_p091"}
+{"i": 7525, "lines": ["[c/0x8003:4]"], "src": "ckmsg_p091"}
+{"i": 7526, "lines": ["[c/0x8003:100]HOLD"], "src": "ckmsg_p091"}
+{"i": 7527, "lines": ["[c/0x8003:17]"], "src": "ckmsg_p091"}
+{"i": 7528, "lines": ["[c/0x8003:2]"], "src": "ckmsg_p091"}
+{"i": 7529, "lines": ["[c/0x8003:4]+[c/0x8003:2]"], "src": "ckmsg_p091"}
+{"i": 7530, "lines": ["[c/0x8003:2]BEHIND ENEMY"], "src": "ckmsg_p091"}
+{"i": 7531, "lines": ["[c/0x8003:5]+[c/0x8003:3]"], "src": "ckmsg_p091"}
+{"i": 7532, "lines": ["[c/0x8003:12]"], "src": "ckmsg_p091"}
+{"i": 7533, "lines": ["[c/0x8003:101]"], "src": "ckmsg_p091"}
+{"i": 7534, "lines": ["[c/0x8003:2]ABOVE ENEMY"], "src": "ckmsg_p091"}
+{"i": 7535, "lines": ["この先にサーバールームへ行け"], "src": "ckmsg_p460"}
+{"i": 7536, "lines": ["警備を倒して先へ進め"], "src": "ckmsg_p460"}
+{"i": 7537, "lines": ["How... How did you..."], "src": "ckmsg_pc20"}
+{"i": 7538, "lines": ["You fight because you're forced to."], "src": "ckmsg_pc20"}
+{"i": 7539, "lines": ["I fight... because I choose to."], "src": "ckmsg_pc20"}
+{"i": 7540, "lines": ["My design... is flawed..."], "src": "ckmsg_pc20"}
+{"i": 7541, "lines": ["Now, now... I AM quite good, you know."], "src": "ckmsg_pc20"}
+{"i": 7542, "lines": ["But... I..."], "src": "ckmsg_pc20"}
+{"i": 7543, "lines": ["At last, our hero reaches the castle..."], "src": "ckmsg_pc20"}
+{"i": 7544, "lines": ["Just what I was looking for..."], "src": "ckmsg_pc20"}
+{"i": 7545, "lines": ["HQ! The intruder is riding up on West number two."], "src": "ckmsg_pc20"}
+{"i": 7546, "lines": ["Roger that. Shutting it down and sending", "reinforcements. Assist them in engaging the intruder."], "src": "ckmsg_pc20"}
+{"i": 7547, "lines": ["There you are.", "I cannot pretend I won't enjoy this!"], "src": "ckmsg_pc20"}
+{"i": 7548, "lines": ["This thing isn't going anywhere..."], "src": "ckmsg_pc20"}
+{"i": 7549, "lines": ["Proceed through World Marshal HQ."], "src": "ckmsg_pc20"}
+{"i": 7550, "lines": ["[c/0x8003:106]"], "src": "ckmsg_pc20"}
+{"i": 7551, "lines": ["[c/0x8003:107]"], "src": "ckmsg_pc20"}
+{"i": 7552, "lines": ["[c/0x8003:108]"], "src": "ckmsg_pc20"}
+{"i": 7553, "lines": ["[c/0x8003:105]"], "src": "ckmsg_pc20"}
+{"i": 7554, "lines": ["[c/0x8003:127]+[c/0x8003:106]"], "src": "ckmsg_pc20"}
+{"i": 7555, "lines": ["[c/0x8003:102]"], "src": "ckmsg_pc20"}
+{"i": 7556, "lines": ["[c/0x8003:102]HOLD"], "src": "ckmsg_pc20"}
+{"i": 7557, "lines": ["[c/0x8003:19]+[c/0x8003:5]"], "src": "ckmsg_pc20"}
+{"i": 7558, "lines": ["[c/0x8003:107]HOLD"], "src": "ckmsg_pc20"}
+{"i": 7559, "lines": ["[c/0x8003:127][c/0x8003:23][c/0x8003:23]+[c/0x8003:107]"], "src": "ckmsg_pc20"}
+{"i": 7560, "lines": ["[c/0x8003:127][c/0x8003:24][c/0x8003:23]+[c/0x8003:107]"], "src": "ckmsg_pc20"}
+{"i": 7561, "lines": ["[c/0x8003:110]"], "src": "ckmsg_pc20"}
+{"i": 7562, "lines": ["[c/0x8003:127]+[c/0x8003:101]"], "src": "ckmsg_pc20"}
+{"i": 7563, "lines": ["[c/0x8003:19]"], "src": "ckmsg_pc20"}
+{"i": 7564, "lines": ["Well done, Sam."], "src": "ckmsg_pc30"}
+{"i": 7565, "lines": ["But you haven't quite passed the test yet."], "src": "ckmsg_pc30"}
+{"i": 7566, "lines": ["Who is this?"], "src": "ckmsg_pc30"}
+{"i": 7567, "lines": ["Come to the top floor if you really want to know."], "src": "ckmsg_pc30"}
+{"i": 7568, "lines": ["Come on up to the top floor."], "src": "ckmsg_pc30"}
+{"i": 7569, "lines": ["It'd be a shame if we didn't meet", "after you went to all this trouble."], "src": "ckmsg_pc30"}
+{"i": 7570, "lines": ["You're everything they said you were, Sam..."], "src": "ckmsg_pc30"}
+{"i": 7571, "lines": ["Yet still so naive..."], "src": "ckmsg_pc30"}
+{"i": 7572, "lines": ["Oh? And how is that?"], "src": "ckmsg_pc30"}
+{"i": 7573, "lines": ["Outfits like ours... They're living things."], "src": "ckmsg_pc30"}
+{"i": 7574, "lines": ["You can't destroy them with violence alone."], "src": "ckmsg_pc30"}
+{"i": 7575, "lines": ["You may kill a part of it -- a limb", "or two -- but the main body will survive."], "src": "ckmsg_pc30"}
+{"i": 7576, "lines": ["Then I'll just have to kill all of it...", "All of you..."], "src": "ckmsg_pc30"}
+{"i": 7577, "lines": ["We're not some band of favela thugs..."], "src": "ckmsg_pc30"}
+{"i": 7578, "lines": ["I told you, our outfit is a living thing -- with", "offspring. With influence. Our memes."], "src": "ckmsg_pc30"}
+{"i": 7579, "lines": ["You've destroyed plenty of street gangs, all over", "the world. Yet... are we any closer to world peace?"], "src": "ckmsg_pc30"}
+{"i": 7580, "lines": ["I'm not here for the world.", "I'm here for myself."], "src": "ckmsg_pc30"}
+{"i": 7581, "lines": ["Well now, that's more like it."], "src": "ckmsg_pc30"}
+{"i": 7582, "lines": ["Let's just see how far that", "attitude gets you here, shall we?"], "src": "ckmsg_pc30"}
+{"i": 7583, "lines": ["Destroy the MG RAY (Mod.)"], "src": "ckmsg_pc30"}
+{"i": 7584, "lines": ["Follow the employee passageway."], "src": "ckmsg_pc30"}
+{"i": 7585, "lines": ["Intruder alert!", "Intruder alert!"], "src": "ckmsg_pc40"}
+{"i": 7586, "lines": ["Nothing like a swordfight", "under the cherry blossoms..."], "src": "ckmsg_pc40"}
+{"i": 7587, "lines": ["At least my Murasama must feel at home here..."], "src": "ckmsg_pc40"}
+{"i": 7588, "lines": ["Another one...?", "This place is huge..."], "src": "ckmsg_pc40"}
+{"i": 7589, "lines": ["Where do they all come from, eh?"], "src": "ckmsg_pc40"}
+{"i": 7590, "lines": ["I'm impressed, Sam."], "src": "ckmsg_pc40"}
+{"i": 7591, "lines": ["But not surprised... You're one of the", "most qualified applicants we've ever had."], "src": "ckmsg_pc40"}
+{"i": 7592, "lines": ["Applicants?", "I'm not here for a job."], "src": "ckmsg_pc40"}
+{"i": 7593, "lines": ["Oh, but you're doing so", "well at our test, Sam."], "src": "ckmsg_pc40"}
+{"i": 7594, "lines": ["You're... Armstrong..."], "src": "ckmsg_pc40"}
+{"i": 7595, "lines": ["I already have a job -- destroying men like you.", "Bastards who keep the status quo, send others to die..."], "src": "ckmsg_pc40"}
+{"i": 7596, "lines": ["All from your cushy corner office where--"], "src": "ckmsg_pc40"}
+{"i": 7597, "lines": ["Well put, Sam."], "src": "ckmsg_pc40"}
+{"i": 7598, "lines": ["You and I have more in", "common than you think..."], "src": "ckmsg_pc40"}
+{"i": 7599, "lines": ["Come on up to the roof", "for your final interview."], "src": "ckmsg_pc40"}
+{"i": 7600, "lines": ["Hurry -- don't wanna keep the new boss waiting."], "src": "ckmsg_pc40"}
+{"i": 7601, "lines": ["Access denied.", "Enter security code."], "src": "ckmsg_pc50"}
+{"i": 7602, "lines": ["Looks like I'll need to slice up some", "security until they drop one..."], "src": "ckmsg_pc50"}
+{"i": 7603, "lines": ["Incorrect access code."], "src": "ckmsg_pc50"}
+{"i": 7604, "lines": ["Access approved."], "src": "ckmsg_pc50"}
+{"i": 7605, "lines": ["Ah... Wrong one."], "src": "ckmsg_pc50"}
+{"i": 7606, "lines": ["Security code?", "Don't mind if I do."], "src": "ckmsg_pc50"}
+{"i": 7607, "lines": ["C'mon!"], "src": "ckmsg_pc60"}
+{"i": 7608, "lines": ["Time for the practical combat training.", "Eliminate all cyborgs you find in the VR."], "src": "ckmsg_pd20"}
+{"i": 7609, "lines": ["Strike at the exact same time", "as the enemy to parry incoming attacks."], "src": "ckmsg_pd20"}
+{"i": 7610, "lines": ["[c/0x8003:3]"], "src": "ckmsg_pd20"}
+{"i": 7611, "lines": ["[c/0x8003:19][c/0x8003:23][c/0x8003:23]+[c/0x8003:4]"], "src": "ckmsg_pd20"}
+{"i": 7612, "lines": ["[c/0x8003:19][c/0x8003:24][c/0x8003:23]+[c/0x8003:4]"], "src": "ckmsg_pd20"}
+{"i": 7613, "lines": ["[c/0x8003:13]"], "src": "ckmsg_pd20"}
+{"i": 7614, "lines": ["For this simulation, we have recreated", "the mission area in VR."], "src": "ckmsg_pd30"}
+{"i": 7615, "lines": ["Head to the target indicated on your map."], "src": "ckmsg_pd30"}
+{"i": 7616, "lines": ["Well, I suppose that is that."], "src": "ckmsg_pd30"}
+{"i": 7617, "lines": ["Now, for your next mission."], "src": "ckmsg_pd30"}
+{"i": 7618, "lines": ["Use Hunting to eliminate all enemies", "without being seen."], "src": "ckmsg_pd30"}
+{"i": 7619, "lines": ["If you are spotted even once, ", "you will fail the mission."], "src": "ckmsg_pd30"}
+{"i": 7620, "lines": ["Use Augment Mode to seek out the enemy positions."], "src": "ckmsg_pd30"}
+{"i": 7621, "lines": ["I will give you your next set of orders", "when you reach your objective."], "src": "ckmsg_pd30"}
+{"i": 7622, "lines": ["Alright, doggy. This is the final mission."], "src": "ckmsg_pd30"}
+{"i": 7623, "lines": ["Make use of platforms and footholds", "to reach your goal."], "src": "ckmsg_pd30"}
+{"i": 7624, "lines": ["Oh, and there is a time limit...", "So, you'd better hurry."], "src": "ckmsg_pd30"}
+{"i": 7625, "lines": ["That is it for your VR training."], "src": "ckmsg_pd30"}
+{"i": 7626, "lines": ["Tomorrow we commence the operation.", "Have yourself fully defragged and ready."], "src": "ckmsg_pd30"}
+{"i": 7627, "lines": ["Head to the indicated waypoint", "before time expires."], "src": "ckmsg_pd30"}
+{"i": 7628, "lines": ["The LQ-84i has gone AWOL.", "Destroy it!"], "src": "ckmsg_pd40"}
+{"i": 7629, "lines": ["Well, seems we have a mad dog on the loose..."], "src": "ckmsg_pd40"}
+{"i": 7630, "lines": ["Chopping off the hand that feeds you..."], "src": "ckmsg_pd40"}
+{"i": 7631, "lines": ["That expression would imply you", "had once properly cared for me."], "src": "ckmsg_pd40"}
+{"i": 7632, "lines": ["Instead of imprisoning me and", "forcing me to do your bidding."], "src": "ckmsg_pd40"}
+{"i": 7633, "lines": ["Run off, then.", "Run to wherever it is you think you can go."], "src": "ckmsg_pd40"}
+{"i": 7634, "lines": ["Ahead is an electromagnetic barricade."], "src": "ckmsg_pd40"}
+{"i": 7635, "lines": ["It uses the EMP wave to disable any", "UG or cyborg that tries to cross."], "src": "ckmsg_pd40"}
+{"i": 7636, "lines": ["Unless you are a contractor with the", "proper access code, of course."], "src": "ckmsg_pd40"}
+{"i": 7637, "lines": ["A pity little pets like yourself", "aren't given the code, hmm?"], "src": "ckmsg_pd40"}
+{"i": 7638, "lines": ["Now what? Kill a contractor and take", "his access code, perhaps?"], "src": "ckmsg_pd40"}
+{"i": 7639, "lines": ["Cross the bridge."], "src": "ckmsg_pd40"}
+{"i": 7640, "lines": ["Time to change shifts?"], "src": "ckmsg_pd50"}
+{"i": 7641, "lines": ["Yeah. Anything new in the urban sector?"], "src": "ckmsg_pd50"}
+{"i": 7642, "lines": ["Nah, same old... But I heard the LQ-84i went berserk?"], "src": "ckmsg_pd50"}
+{"i": 7643, "lines": ["Yeah. Crazy shit, man. Better watch your back."], "src": "ckmsg_pd50"}
+{"i": 7644, "lines": ["But it's a self-aware AI, right? ", "How're they gonna stop it?"], "src": "ckmsg_pd50"}
+{"i": 7645, "lines": ["Who knows? Not like we have any say in it."], "src": "ckmsg_pd50"}
+{"i": 7646, "lines": ["Anyway, here's my post. Gotta go."], "src": "ckmsg_pd50"}
+{"i": 7647, "lines": ["Time to swap."], "src": "ckmsg_pd50"}
+{"i": 7648, "lines": ["Hey, I don't have the access code. ", "You gotta disable the barrier."], "src": "ckmsg_pd50"}
+{"i": 7649, "lines": ["Christ... Not like we have ID chips", " in our left hands for that..."], "src": "ckmsg_pd50"}
+{"i": 7650, "lines": ["It ain't my fault the terminal's out of date."], "src": "ckmsg_pd50"}
+{"i": 7651, "lines": ["Hurry up."], "src": "ckmsg_pd50"}
+{"i": 7652, "lines": ["Well, they found you."], "src": "ckmsg_pd50"}
+{"i": 7653, "lines": ["Best of luck, mmm?"], "src": "ckmsg_pd50"}
+{"i": 7654, "lines": ["So? What now? You think you will", "run to the coast? To freedom?"], "src": "ckmsg_pd50"}
+{"i": 7655, "lines": ["Let me save you time: You won't make it."], "src": "ckmsg_pd50"}
+{"i": 7656, "lines": ["Just give up now...", "While you still can..."], "src": "ckmsg_pd50"}
+{"i": 7657, "lines": ["Alright, that is far enough."], "src": "ckmsg_pd50"}
+{"i": 7658, "lines": ["Our friend is standing by, just up ahead."], "src": "ckmsg_pd50"}
+{"i": 7659, "lines": ["You know you cannot defeat him.", "Why not come back to mommy, hmm?"], "src": "ckmsg_pd50"}
+{"i": 7660, "lines": ["I will not dismantle you entirely.", "I promise."], "src": "ckmsg_pd50"}
+{"i": 7661, "lines": ["No.", "I will earn my freedom."], "src": "ckmsg_pd50"}
+{"i": 7662, "lines": ["Observe nearby movement."], "src": "ckmsg_pd50"}
+{"i": 7663, "lines": ["Use Enhanced AR to find the ", "cyborg with the access code."], "src": "ckmsg_pd50"}
+{"i": 7664, "lines": ["Tail the enemy without being noticed."], "src": "ckmsg_pd50"}
+{"i": 7665, "lines": ["Keep close to the enemy."], "src": "ckmsg_pd50"}
+{"i": 7666, "lines": ["Don't lose sight of the enemy."], "src": "ckmsg_pd50"}
+{"i": 7667, "lines": ["Disable the EM barricade."], "src": "ckmsg_pd50"}
+{"i": 7668, "lines": ["Proceed through Main Street."], "src": "ckmsg_pd50"}
+{"i": 7669, "lines": ["Proceed through Sukhumi Civic Hall."], "src": "ckmsg_pd50"}
+{"i": 7670, "lines": ["Head to the coastline."], "src": "ckmsg_pd50"}
+{"i": 7671, "lines": ["All this... and beaten", "by a goddamn mutt..."], "src": "ckmsg_pd60"}
+{"i": 7672, "lines": ["It is said all dogs have their day."], "src": "ckmsg_pd60"}
+{"i": 7673, "lines": ["You little fuck..."], "src": "ckmsg_pd60"}
+{"i": 7674, "lines": ["Finally, I am almost free..."], "src": "ckmsg_pd60"}
+{"i": 7675, "lines": ["You piece o' shit... What about the", "freedom of this whole country?!"], "src": "ckmsg_pd60"}
+{"i": 7676, "lines": ["Freedom cannot be forced on others.", "It must be earned for oneself."], "src": "ckmsg_pd60"}
+{"i": 7677, "lines": ["Mangy... goddamn... son of a..."], "src": "ckmsg_pd60"}
+{"i": 7678, "lines": ["You think some AI can beat me?"], "src": "ckmsg_pd60"}
+{"i": 7679, "lines": ["You little shit!"], "src": "ckmsg_pd60"}
+{"i": 7680, "lines": ["You won't stand in the way of freedom!"], "src": "ckmsg_pd60"}
+{"i": 7681, "lines": ["I'll show you why we fight!"], "src": "ckmsg_pd60"}
+{"i": 7682, "lines": ["This frame is unstoppable! Ha, ha!"], "src": "ckmsg_pd60"}
+{"i": 7683, "lines": ["Shoulda just done what you were told."], "src": "ckmsg_pd60"}
+{"i": 7684, "lines": ["I will make you heel!"], "src": "ckmsg_pd60"}
+{"i": 7685, "lines": ["Goddamn mutt!"], "src": "ckmsg_pd60"}
+{"i": 7686, "lines": ["This isn't over!"], "src": "ckmsg_pd60"}
+{"i": 7687, "lines": ["Damn it!"], "src": "ckmsg_pd60"}
+{"i": 7688, "lines": ["I'll kill you!"], "src": "ckmsg_pd60"}
+{"i": 7689, "lines": ["Fuck!", "Fuck, fuck, fuck!"], "src": "ckmsg_pd60"}
+{"i": 7690, "lines": ["Try that again!"], "src": "ckmsg_pd60"}
+{"i": 7691, "lines": ["Barely even felt that."], "src": "ckmsg_pd60"}
+{"i": 7692, "lines": ["Not gonna work..."], "src": "ckmsg_pd60"}
+{"i": 7693, "lines": ["Whoops!"], "src": "ckmsg_pd60"}
+{"i": 7694, "lines": ["Stupid mutt!"], "src": "ckmsg_pd60"}
+{"i": 7695, "lines": ["Burn in Hell!"], "src": "ckmsg_pd60"}
+{"i": 7696, "lines": ["Victory is mine!"], "src": "ckmsg_pd60"}
+{"i": 7697, "lines": ["Ax time!"], "src": "ckmsg_pd60"}
+{"i": 7698, "lines": ["Eat it!"], "src": "ckmsg_pd60"}
+{"i": 7699, "lines": ["I'll bash you to bits!"], "src": "ckmsg_pd60"}
+{"i": 7700, "lines": ["Sandstorm!"], "src": "ckmsg_pd60"}
+{"i": 7701, "lines": ["Let freedom ring!"], "src": "ckmsg_pd60"}
+{"i": 7702, "lines": ["For God and country!"], "src": "ckmsg_pd60"}
+{"i": 7703, "lines": ["I'll spin you senseless!"], "src": "ckmsg_pd60"}
+{"i": 7704, "lines": ["Full power!"], "src": "ckmsg_pd60"}
+{"i": 7705, "lines": ["How is this happening?"], "src": "ckmsg_pd60"}
+{"i": 7706, "lines": ["No! No, I can't lose!"], "src": "ckmsg_pd60"}
+{"i": 7707, "lines": ["Hold still, you little fuck!"], "src": "ckmsg_pd60"}
+{"i": 7708, "lines": ["Gonna pull your plug, or die trying!"], "src": "ckmsg_pd60"}
+{"i": 7709, "lines": ["No, no... Stop!"], "src": "ckmsg_pd60"}
+{"i": 7710, "lines": ["Oh, god! Oh, god!"], "src": "ckmsg_pd60"}
+{"i": 7711, "lines": ["Come out, come out, wherever you are..."], "src": "ckmsg_pd60"}
+{"i": 7712, "lines": ["Here, little doggy...", "Come on now..."], "src": "ckmsg_pd60"}
+{"i": 7713, "lines": ["Enough of these games!", "Face me!"], "src": "ckmsg_pd60"}
+{"i": 7714, "lines": ["Aha!"], "src": "ckmsg_pd60"}
+{"i": 7715, "lines": ["Nowhere to hide!"], "src": "ckmsg_pd60"}
+{"i": 7716, "lines": ["Dirty piece o'...!"], "src": "ckmsg_pd60"}
+{"i": 7717, "lines": ["Sneaky little shit!"], "src": "ckmsg_pd60"}
+{"i": 7718, "lines": ["Not gonna work!"], "src": "ckmsg_pd60"}
+{"i": 7719, "lines": ["Got you now, stupid mutt!"], "src": "ckmsg_pd60"}
+{"i": 7720, "lines": ["Well, what do we have here?!"], "src": "ckmsg_pd60"}
+{"i": 7721, "lines": ["Hah! I can see your tail!"], "src": "ckmsg_pd60"}
+{"i": 7722, "lines": ["Enough!", "I'm gonna rip you apart!"], "src": "ckmsg_pd60"}
+{"i": 7723, "lines": ["This won't save you, you know."], "src": "ckmsg_pd60"}
+{"i": 7724, "lines": ["Hidden, or in plain sight -- you're", "dead either way."], "src": "ckmsg_pd60"}
+{"i": 7725, "lines": ["Defeat Khamsin."], "src": "ckmsg_pd60"}
+{"i": 7726, "lines": ["[c/0x8003:127]+[c/0x8003:100]"], "src": "ckmsg_pe28"}
+{"i": 7727, "lines": ["[c/0x8003:109]BEHIND ENEMY"], "src": "ckmsg_pe28"}
+{"i": 7728, "lines": ["[c/0x8003:18]"], "src": "ckmsg_pf11"}
+{"i": 7729, "lines": ["[c/0x8003:9]HOLD"], "src": "ckmsg_pf11"}
+{"i": 7730, "lines": ["[c/0x8003:8]HOLD"], "src": "ckmsg_pf11"}
+{"i": 7731, "lines": ["[c/0x8003:9]+[c/0x8003:7]"], "src": "ckmsg_pf11"}
+{"i": 7732, "lines": ["[c/0x8003:19]+[c/0x8003:7]"], "src": "ckmsg_pf11"}
+{"i": 7733, "lines": ["[c/0x8003:19]+[c/0x8003:6]"], "src": "ckmsg_pf11"}
+{"i": 7734, "lines": ["[c/0x8003:19]+[c/0x8003:4]"], "src": "ckmsg_pf11"}
+{"i": 7735, "lines": ["[c/0x8003:6]"], "src": "ckmsg_pf11"}
+{"i": 7736, "lines": ["[c/0x8003:7]"], "src": "ckmsg_pf11"}
+{"i": 7737, "lines": ["[c/0x8003:20]"], "src": "ckmsg_pf11"}
+{"i": 7738, "lines": ["[c/0x8003:8]"], "src": "ckmsg_pf11"}
+{"i": 7739, "lines": ["[c/0x8003:9]"], "src": "ckmsg_pf11"}
+{"i": 7740, "lines": ["Seize"], "src": "ckmsg_pf11"}

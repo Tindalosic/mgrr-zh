@@ -1,0 +1,60 @@
+{"i": 6000, "lines": ["Shit!"]}
+{"i": 6001, "lines": ["Dammit!"]}
+{"i": 6002, "lines": ["Raiden? Raiden, respond!", "Raiden?! Raiidennn!"]}
+{"i": 6003, "lines": ["What happened?! What is going on?!", "Raiden, answer me! Raiden?! ...Damnit!"]}
+{"i": 6004, "lines": ["Raiden, what's wrong?!  C'mon buddy, answer me...  Raiden?!  RAIDEN!!!"]}
+{"i": 6005, "lines": ["Raiden?  This can't be happening.  Raiden!  RAIDEN!!!"]}
+{"i": 6006, "lines": ["Raiden!  Answer me!  Raiden!  No... No!"]}
+{"i": 6007, "lines": ["What?  Raiden?!  No... Noooo!  Raiden!!!!"]}
+{"i": 6008, "lines": ["This cannot be!  Raiden, what's happened!  You're supposed to be stronger than this!"]}
+{"i": 6009, "lines": ["Raiden, what's wrong?  Answer me!  Raiden!  RAIDEN!!"]}
+{"i": 6010, "lines": ["To parry incoming hits, throw out your own barrage of", "light attacks while your foe is on the offensive!"]}
+{"i": 6011, "lines": ["Parry at just the right moment to deflect an attack,", "and expose your enemy to counterattack!"]}
+{"i": 6012, "lines": ["Aw, yeah..."]}
+{"i": 6013, "lines": ["Nice..."]}
+{"i": 6014, "lines": ["Push the movement key corresponding to the direction ", "of an enemy attack and press [b/B-Light-Attack] at the perfect ", "moment to use the HF Blade to parry your foe."]}
+{"i": 6015, "lines": ["Head to the indicated waypoint."]}
+{"i": 6016, "lines": ["Eliminate all enemies."]}
+{"i": 6017, "lines": ["Infiltrate Sukhumi Civic Hall."]}
+{"i": 6018, "lines": ["[b/B-Light-Attack]"]}
+{"i": 6019, "lines": ["Light Attack"]}
+{"i": 6020, "lines": ["[b/B-Heavy-Attack]"]}
+{"i": 6021, "lines": ["Strong Attack"]}
+{"i": 6022, "lines": ["[b/B-Jump]"]}
+{"i": 6023, "lines": ["Jump"]}
+{"i": 6024, "lines": ["[c/0x8003:113]"]}
+{"i": 6025, "lines": ["Camera Control"]}
+{"i": 6026, "lines": ["[c/0x8003:124]"]}
+{"i": 6027, "lines": ["Camera Reset"]}
+{"i": 6028, "lines": ["[b/B-Blade-Mode]HOLD"]}
+{"i": 6029, "lines": ["Blade Mode"]}
+{"i": 6030, "lines": ["[c/0x8003:116]"]}
+{"i": 6031, "lines": ["Horizontal Slice"]}
+{"i": 6032, "lines": ["[c/0x8003:117]"]}
+{"i": 6033, "lines": ["Vertical Slice"]}
+{"i": 6034, "lines": ["[b/B-Rotate-Camera]"]}
+{"i": 6035, "lines": ["Free Blade Mode"]}
+{"i": 6036, "lines": ["[b/C-LStick]"]}
+{"i": 6037, "lines": ["[c/0x8003:119][c/0x8003:120][c/0x8003:121][c/0x8003:122]"]}
+{"i": 6038, "lines": ["Move"]}
+{"i": 6039, "lines": ["[b/C-LT]+[b/C-RT]"]}
+{"i": 6040, "lines": ["Precision Mode"]}
+{"i": 6041, "lines": ["[c/0x8003:127]"]}
+{"i": 6042, "lines": ["[c/0x8003:127]+[b/B-Ninja-Run]"]}
+{"i": 6043, "lines": ["Ninja Run"]}
+{"i": 6044, "lines": ["[c/0x8003:127]+[b/B-Light-Attack]"]}
+{"i": 6045, "lines": ["Parry"]}
+{"i": 6046, "lines": ["[b/C-B]"]}
+{"i": 6047, "lines": ["Strike Chance"]}
+{"i": 6048, "lines": ["[b/B-Change-Focus]"]}
+{"i": 6049, "lines": ["Toggle Lock-on/off"]}
+{"i": 6050, "lines": ["[b/C-RT]"]}
+{"i": 6051, "lines": ["Evade"]}
+{"i": 6052, "lines": ["[c/0x8003:125]"]}
+{"i": 6053, "lines": ["Toggle AR Display"]}
+{"i": 6054, "lines": ["[b/B-Use-Subweapon]"]}
+{"i": 6055, "lines": ["Sub-weapon"]}
+{"i": 6056, "lines": ["[c/0x8003:128]"]}
+{"i": 6057, "lines": ["Use Sub-weapon"]}
+{"i": 6058, "lines": ["Slide"]}
+{"i": 6059, "lines": ["[b/B-Use-Subweapon]HOLD"]}
